@@ -1,0 +1,1038 @@
+{
+  "source": "https://docs.brightdata.com/llms.txt",
+  "count": 172,
+  "entries": [
+    {
+      "category": "scraper-api-ai-search",
+      "name": "Search by Prompt",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/ai-search-apis/chatgpt-search-by-prompt.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-delivery",
+      "name": "Deliver snapshot to storage or webhook",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/delivery-apis/deliver-snapshot.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-delivery",
+      "name": "Download Snapshot",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/delivery-apis/download-snapshot.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-ecommerce",
+      "name": "Collect Products by URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/e-commerce-apis/amazon-products-collect-by-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-ecommerce",
+      "name": "Discover by Best Sellers URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/e-commerce-apis/amazon-products-discover-by-best-sellers-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-ecommerce",
+      "name": "Discover Amazon products by category URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/e-commerce-apis/amazon-products-discover-by-category-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-ecommerce",
+      "name": "Discover Amazon products by keyword",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/e-commerce-apis/amazon-products-discover-by-keyword.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-ecommerce",
+      "name": "Discover by UPC",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/e-commerce-apis/amazon-products-discover-by-upc.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-ecommerce",
+      "name": "Collect Products Global by URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/e-commerce-apis/amazon-products-global-collect-by-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-ecommerce",
+      "name": "Discover by Brand",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/e-commerce-apis/amazon-products-global-discover-by-brand.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-ecommerce",
+      "name": "Discover Amazon global by category URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/e-commerce-apis/amazon-products-global-discover-by-category-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-ecommerce",
+      "name": "Discover by Keywords",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/e-commerce-apis/amazon-products-global-discover-by-keywords.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-ecommerce",
+      "name": "Discover by Seller",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/e-commerce-apis/amazon-products-global-discover-by-seller.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-ecommerce",
+      "name": "Collect Products Search by URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/e-commerce-apis/amazon-products-search-collect-by-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-ecommerce",
+      "name": "Collect Reviews by URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/e-commerce-apis/amazon-reviews-collect-by-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-ecommerce",
+      "name": "Collect Sellers Info by URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/e-commerce-apis/amazon-sellers-info-collect-by-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-management",
+      "name": "Cancel Snapshot",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/management-apis/cancel-snapshot.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-management",
+      "name": "Get Snapshot Delivery Parts",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/management-apis/get-snapshot-delivery-parts.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-management",
+      "name": "Get Snapshot Input",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/management-apis/get-snapshot-input.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-management",
+      "name": "Get Snapshots",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/management-apis/get-snapshots.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-management",
+      "name": "Monitor Delivery",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/management-apis/monitor-delivery.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-management",
+      "name": "Rerun Snapshot",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/management-apis/rerun-snapshot.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Collect Facebook comments by URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/facebook-comments-collect-by-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Collect Company Reviews by URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/facebook-company-reviews-collect-by-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Collect Events by URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/facebook-events-collect-by-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Discover Events by URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/facebook-events-discover-by-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Discover Events by Venue",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/facebook-events-discover-by-venue.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Collect Marketplace Listings by URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/facebook-marketplace-collect-by-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Discover Marketplace Listings by Keyword",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/facebook-marketplace-discover-by-keyword.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Discover Marketplace Listings by URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/facebook-marketplace-discover-by-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Collect Pages and Profiles by URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/facebook-pages-and-profiles-collect-by-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Collect Page Posts by URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/facebook-pages-posts-collect-by-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Discover Page Posts by Username",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/facebook-pages-posts-discover-by-username.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Collect Posts by Group URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/facebook-posts-by-group-collect-by-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Collect Facebook posts by URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/facebook-posts-collect-by-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Collect Facebook profiles by URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/facebook-profiles-collect-by-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Collect Reels by Profile URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/facebook-reels-collect-by-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Collect Instagram comments by URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/instagram-comments-collect-by-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Collect Instagram posts by URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/instagram-posts-collect-by-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Discover Instagram posts by URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/instagram-posts-discover-by-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Collect Instagram profiles by URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/instagram-profiles-collect-by-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Discover by Username",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/instagram-profiles-discover-by-username.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Collect All Reels",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/instagram-reels-collect-all.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Collect Reels by URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/instagram-reels-collect-by-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Discover Instagram reels by URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/instagram-reels-discover-by-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Collect LinkedIn Companies by URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/linkedin-companies-collect-by-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Collect LinkedIn Jobs by URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/linkedin-jobs-collect-by-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Discover LinkedIn Jobs by Keyword",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/linkedin-jobs-discover-by-keyword.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Discover LinkedIn Jobs by URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/linkedin-jobs-discover-by-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Discover New LinkedIn Profiles",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/linkedin-people-discover-new-profiles.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Collect LinkedIn Posts by URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/linkedin-posts-collect-by-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Discover LinkedIn Posts by Company URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/linkedin-posts-discover-by-company-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Discover LinkedIn Posts by Profile URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/linkedin-posts-discover-by-profile-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Discover LinkedIn Posts by URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/linkedin-posts-discover-by-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Collect LinkedIn Profiles by URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/linkedin-profiles-collect-by-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Social Media Scraper APIs",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/overview.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Pinterest API Scrapers",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/pinterest.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Quora API Scrapers",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/quora.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Collect Reddit comments by URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/reddit-comments-collect-by-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Collect Reddit posts by URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/reddit-posts-collect-by-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Discover Posts by Keyword",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/reddit-posts-discover-by-keyword.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Discover Posts by Subreddit URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/reddit-posts-discover-by-subreddit-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Collect TikTok comments by URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/tiktok-comments-collect-by-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Collect Posts by Profile Fast API",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/tiktok-posts-by-profile-fast-api-collect-by-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Collect TikTok posts by URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/tiktok-posts-collect-by-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Discover TikTok posts by keyword",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/tiktok-posts-discover-by-keyword.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Discover by Profile URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/tiktok-posts-discover-by-profile-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Discover TikTok posts by URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/tiktok-posts-discover-by-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Collect TikTok profiles by URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/tiktok-profiles-collect-by-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Discover by Search URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/tiktok-profiles-discover-by-search-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Collect Shop by URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/tiktok-shop-collect-by-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Discover by Category",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/tiktok-shop-discover-by-category.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Discover TikTok Shop products by keyword",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/tiktok-shop-discover-by-keyword.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Discover by Shop",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/tiktok-shop-discover-by-shop.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Collect X (Twitter) posts by URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/twitter-posts-collect-by-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Discover Posts by Profile URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/twitter-posts-discover-by-profile-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Discover Most Recent Posts by Profile URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/twitter-posts-discover-by-profile-url-most-recent.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Discover Posts by Profiles Array",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/twitter-posts-discover-by-profiles-array.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Collect X (Twitter) profiles by URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/twitter-profiles-collect-by-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Discover Profiles by Username",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/twitter-profiles-discover-by-username.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Vimeo API Scrapers",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/vimeo.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Collect Channels by URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/youtube-channels-collect-by-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Discover Channels by Keyword",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/youtube-channels-discover-by-keyword.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Collect YouTube comments by URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/youtube-comments-collect-by-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Collect Videos by URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/youtube-videos-collect-by-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Discover Videos by Explore",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/youtube-videos-discover-by-explore.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Discover Videos by Hashtag",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/youtube-videos-discover-by-hashtag.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Discover Videos by Keyword",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/youtube-videos-discover-by-keyword.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Discover Videos by Podcast URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/youtube-videos-discover-by-podcast-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Discover Videos by Search Filters",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/youtube-videos-discover-by-search-filters.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Discover Videos by URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/youtube-videos-discover-by-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Async Amazon Data Collection",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/amazon/async-requests.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Amazon Data Delivery to Amazon S3",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/amazon/data-delivery/amazon-s3.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Amazon Data Delivery via Webhook",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/amazon/data-delivery/webhooks.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Amazon Scraper API",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/amazon/introduction.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Amazon Scraper Quickstart",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/amazon/quickstart.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Send Your First Amazon API Request",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/amazon/send-first-request.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Async ChatGPT Search Collection",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/chatgpt/async-requests.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "ChatGPT Data Delivery to Amazon S3",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/chatgpt/data-delivery/amazon-s3.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "ChatGPT Data Delivery via Webhook",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/chatgpt/data-delivery/webhooks.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "ChatGPT Scraper API",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/chatgpt/introduction.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "ChatGPT Scraper Quickstart",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/chatgpt/quickstart.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Send Your First ChatGPT Search Request",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/chatgpt/send-first-request.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Query fan-out and web search control",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/concepts/query-fan-out.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Understanding sync vs. async requests",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/concepts/sync-vs-async.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Web Scraper API vs DIY scraping",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/concepts/web-scraper-api-vs-diy.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Async Batch Requests for Facebook",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/facebook/async-requests.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Facebook Data Delivery to Amazon S3",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/facebook/data-delivery/amazon-s3.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Facebook Data Delivery via Webhook",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/facebook/data-delivery/webhooks.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Facebook Scraper API",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/facebook/introduction.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Facebook Scraper Quickstart",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/facebook/quickstart.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Send Your First Facebook API Request",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/facebook/send-first-request.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "How to scrape Google data in bulk",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/google/async-requests.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "How to deliver Google data to Amazon S3",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/google/data-delivery/amazon-s3.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "How to receive Google data via webhooks",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/google/data-delivery/webhooks.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Google Scraper API",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/google/introduction.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Google Scraper Quickstart",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/google/quickstart.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Send Your First Google API Request",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/google/send-first-request.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "How to scrape Instagram data in bulk",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/instagram/async-requests.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Instagram Data Delivery to Amazon S3",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/instagram/data-delivery/amazon-s3.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Instagram Data Delivery via Webhook",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/instagram/data-delivery/webhooks.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Instagram Scraper API",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/instagram/introduction.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Instagram Scraper Quickstart",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/instagram/quickstart.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Send Your First Instagram API Request",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/instagram/send-first-request.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "How to scrape LinkedIn data in bulk",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/linkedin/async-requests.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "How to deliver LinkedIn data to Amazon S3",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/linkedin/data-delivery/amazon-s3.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "How to receive LinkedIn data via webhooks",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/linkedin/data-delivery/webhooks.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "LinkedIn Scraper API",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/linkedin/introduction.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "LinkedIn Scraper Quickstart",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/linkedin/quickstart.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Send Your First LinkedIn API Request",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/linkedin/send-first-request.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Managed Services",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/managed-services.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Scrapers",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/overview.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "How to scrape Reddit data in bulk",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/reddit/async-requests.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "How to deliver Reddit data to Amazon S3",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/reddit/data-delivery/amazon-s3.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "How to receive Reddit data via webhooks",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/reddit/data-delivery/webhooks.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Reddit Scraper API",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/reddit/introduction.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Reddit Scraper Quickstart",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/reddit/quickstart.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Send Your First Reddit API Request",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/reddit/send-first-request.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "AI Web Scrapers Documentation",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/scrapers-library/ai-scrapers.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Scrapers library API reference",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/scrapers-library/api-reference.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Custom inputs",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/scrapers-library/custom-inputs.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Deadline Feature",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/scrapers-library/deadline-feature.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Delivery Options",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/scrapers-library/delivery-options.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Error codes by Endpoint",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/scrapers-library/error-list-by-endpoint.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Scrapers FAQs",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/scrapers-library/faqs.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Clay integration",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/scrapers-library/integrations/clay.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Scrapers Library overview",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/scrapers-library/overview.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Scrapers - Quick Start",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/scrapers-library/quickstart.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Streamed and file delivery",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/scrapers-library/stream-and-file-delivery.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Success Rate alerts for Scrapers",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/scrapers-library/success-rate.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Working with Sources in AI Scrapers",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/scrapers-library/working-with-sources.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Async TikTok Data Collection",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/tiktok/async-requests.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "TikTok Data Delivery to Amazon S3",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/tiktok/data-delivery/amazon-s3.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "TikTok Data Delivery via Webhook",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/tiktok/data-delivery/webhooks.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "TikTok Scraper API",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/tiktok/introduction.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "TikTok Scraper Quickstart",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/tiktok/quickstart.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Send Your First TikTok API Request",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/tiktok/send-first-request.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Build a daily Amazon price monitor",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/tutorials/amazon-price-monitor.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Send LinkedIn profiles to your CRM",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/tutorials/linkedin-to-crm.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Build a keyword social listener",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/tutorials/social-listener.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Async Batch Requests for X (Twitter)",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/twitter/async-requests.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "X (Twitter) Data Delivery to Amazon S3",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/twitter/data-delivery/amazon-s3.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "X (Twitter) Data Delivery via Webhook",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/twitter/data-delivery/webhooks.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "X (Twitter) Scraper API",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/twitter/introduction.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "X (Twitter) Scraper Quickstart",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/twitter/quickstart.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Send Your First X (Twitter) API Request",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/twitter/send-first-request.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Async Batch Requests for YouTube",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/youtube/async-requests.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "YouTube Data Delivery to Amazon S3",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/youtube/data-delivery/amazon-s3.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "YouTube Data Delivery via Webhook",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/youtube/data-delivery/webhooks.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "YouTube Scraper API",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/youtube/introduction.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "YouTube Scraper Quickstart",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/youtube/quickstart.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Send Your First YouTube API Request",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/youtube/send-first-request.md",
+      "kind": "doc-page"
+    }
+  ]
+}

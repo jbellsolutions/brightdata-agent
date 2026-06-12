@@ -1,0 +1,86 @@
+{
+  "source": "https://docs.brightdata.com/api-reference/",
+  "count": 10,
+  "entries": [
+    {
+      "category": "marketplace",
+      "name": "List datasets",
+      "docs_url": "https://docs.brightdata.com/api-reference/marketplace-dataset-api/get-dataset-list.md",
+      "kind": "api",
+      "method": "GET",
+      "path": "/datasets/list"
+    },
+    {
+      "category": "marketplace",
+      "name": "Trigger async scrape",
+      "docs_url": "https://docs.brightdata.com/api-reference/rest-api/scraper/asynchronous-requests.md",
+      "kind": "api",
+      "method": "POST",
+      "path": "/datasets/v3/trigger"
+    },
+    {
+      "category": "marketplace",
+      "name": "Synchronous scrape",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/synchronous-requests.md",
+      "kind": "api",
+      "method": "POST",
+      "path": "/datasets/v3/scrape"
+    },
+    {
+      "category": "marketplace",
+      "name": "Monitor progress",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/management-apis/monitor-progress.md",
+      "kind": "api",
+      "method": "GET",
+      "path": "/datasets/v3/progress/{snapshot_id}"
+    },
+    {
+      "category": "marketplace",
+      "name": "Download snapshot",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/management-apis/snapshot-data.md",
+      "kind": "api",
+      "method": "GET",
+      "path": "/datasets/v3/snapshot/{snapshot_id}"
+    },
+    {
+      "category": "unlocker",
+      "name": "Unlock website",
+      "docs_url": "https://docs.brightdata.com/api-reference/rest-api/unlocker/unlock-website.md",
+      "kind": "api",
+      "method": "POST",
+      "path": "/request"
+    },
+    {
+      "category": "serp",
+      "name": "SERP API",
+      "docs_url": "https://docs.brightdata.com/api-reference/rest-api/serp/serp-api.md",
+      "kind": "api",
+      "method": "POST",
+      "path": "/request"
+    },
+    {
+      "category": "scraper-studio",
+      "name": "Trigger collector",
+      "docs_url": "https://docs.brightdata.com/api-reference/scraper-studio-api/Trigger_a_scraper_for_batch_collection_method.md",
+      "kind": "api",
+      "method": "POST",
+      "path": "/dca/trigger"
+    },
+    {
+      "category": "scraper-studio",
+      "name": "Get collector dataset",
+      "docs_url": "https://docs.brightdata.com/api-reference/scraper-studio-api/Receive_batch_data.md",
+      "kind": "api",
+      "method": "GET",
+      "path": "/dca/dataset"
+    },
+    {
+      "category": "browser",
+      "name": "Browser sessions",
+      "docs_url": "https://docs.brightdata.com/api-reference/browser-api/get-sessions.md",
+      "kind": "api",
+      "method": "GET",
+      "path": "/browser/sessions"
+    }
+  ]
+}

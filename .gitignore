@@ -1,0 +1,9 @@
+*.db
+*.sqlite
+.DS_Store
+.env
+.env.*
+!.env.example
+/tmp/
+cli/brightdata/brightdata-pp-cli
+**/data.db

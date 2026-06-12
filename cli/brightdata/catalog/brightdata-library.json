@@ -1,0 +1,4871 @@
+{
+  "generated_at": "2026-06-12",
+  "source": "https://docs.brightdata.com/llms.txt",
+  "sources": [
+    "https://docs.brightdata.com/llms.txt",
+    "https://docs.brightdata.com/api-reference/marketplace-dataset-api/get-dataset-list.md",
+    "https://brightdata.com/pricing",
+    "https://brightdata.com/"
+  ],
+  "counts": {
+    "total_entries": 805,
+    "doc_pages": 791,
+    "scraper_api_pages": 172,
+    "rest_api_endpoints": 10,
+    "products": 12,
+    "pricing_pages": 6
+  },
+  "entries": [
+    {
+      "category": "marketplace",
+      "name": "List datasets",
+      "docs_url": "https://docs.brightdata.com/api-reference/marketplace-dataset-api/get-dataset-list.md",
+      "kind": "api",
+      "method": "GET",
+      "path": "/datasets/list"
+    },
+    {
+      "category": "marketplace",
+      "name": "Trigger async scrape",
+      "docs_url": "https://docs.brightdata.com/api-reference/rest-api/scraper/asynchronous-requests.md",
+      "kind": "api",
+      "method": "POST",
+      "path": "/datasets/v3/trigger"
+    },
+    {
+      "category": "marketplace",
+      "name": "Synchronous scrape",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/synchronous-requests.md",
+      "kind": "api",
+      "method": "POST",
+      "path": "/datasets/v3/scrape"
+    },
+    {
+      "category": "marketplace",
+      "name": "Monitor progress",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/management-apis/monitor-progress.md",
+      "kind": "api",
+      "method": "GET",
+      "path": "/datasets/v3/progress/{snapshot_id}"
+    },
+    {
+      "category": "marketplace",
+      "name": "Download snapshot",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/management-apis/snapshot-data.md",
+      "kind": "api",
+      "method": "GET",
+      "path": "/datasets/v3/snapshot/{snapshot_id}"
+    },
+    {
+      "category": "unlocker",
+      "name": "Unlock website",
+      "docs_url": "https://docs.brightdata.com/api-reference/rest-api/unlocker/unlock-website.md",
+      "kind": "api",
+      "method": "POST",
+      "path": "/request"
+    },
+    {
+      "category": "serp",
+      "name": "SERP API",
+      "docs_url": "https://docs.brightdata.com/api-reference/rest-api/serp/serp-api.md",
+      "kind": "api",
+      "method": "POST",
+      "path": "/request"
+    },
+    {
+      "category": "scraper-studio",
+      "name": "Trigger collector",
+      "docs_url": "https://docs.brightdata.com/api-reference/scraper-studio-api/Trigger_a_scraper_for_batch_collection_method.md",
+      "kind": "api",
+      "method": "POST",
+      "path": "/dca/trigger"
+    },
+    {
+      "category": "scraper-studio",
+      "name": "Get collector dataset",
+      "docs_url": "https://docs.brightdata.com/api-reference/scraper-studio-api/Receive_batch_data.md",
+      "kind": "api",
+      "method": "GET",
+      "path": "/dca/dataset"
+    },
+    {
+      "category": "browser",
+      "name": "Browser sessions",
+      "docs_url": "https://docs.brightdata.com/api-reference/browser-api/get-sessions.md",
+      "kind": "api",
+      "method": "GET",
+      "path": "/browser/sessions"
+    },
+    {
+      "category": "product",
+      "name": "Web Scraper API",
+      "docs_url": "https://docs.brightdata.com/scraping-automation/web-scraper-api/overview.md",
+      "kind": "product"
+    },
+    {
+      "category": "product",
+      "name": "Web Unlocker",
+      "docs_url": "https://docs.brightdata.com/scraping-automation/web-unlocker/overview.md",
+      "kind": "product"
+    },
+    {
+      "category": "product",
+      "name": "SERP API",
+      "docs_url": "https://docs.brightdata.com/scraping-automation/serp-api/overview.md",
+      "kind": "product"
+    },
+    {
+      "category": "product",
+      "name": "Scraper Studio",
+      "docs_url": "https://docs.brightdata.com/datasets/scraper-studio/overview.md",
+      "kind": "product"
+    },
+    {
+      "category": "product",
+      "name": "Datasets Marketplace",
+      "docs_url": "https://docs.brightdata.com/datasets/marketplace/overview.md",
+      "kind": "product"
+    },
+    {
+      "category": "product",
+      "name": "Residential Proxies",
+      "docs_url": "https://docs.brightdata.com/proxy-networks/residential/overview.md",
+      "kind": "product"
+    },
+    {
+      "category": "product",
+      "name": "ISP Proxies",
+      "docs_url": "https://docs.brightdata.com/proxy-networks/isp/overview.md",
+      "kind": "product"
+    },
+    {
+      "category": "product",
+      "name": "Datacenter Proxies",
+      "docs_url": "https://docs.brightdata.com/proxy-networks/datacenter/overview.md",
+      "kind": "product"
+    },
+    {
+      "category": "product",
+      "name": "Mobile Proxies",
+      "docs_url": "https://docs.brightdata.com/proxy-networks/mobile/overview.md",
+      "kind": "product"
+    },
+    {
+      "category": "product",
+      "name": "Browser API",
+      "docs_url": "https://docs.brightdata.com/scraping-automation/browser-api/overview.md",
+      "kind": "product"
+    },
+    {
+      "category": "product",
+      "name": "Crawl API",
+      "docs_url": "https://docs.brightdata.com/api-reference/rest-api/scraper/crawl-api.md",
+      "kind": "product"
+    },
+    {
+      "category": "product",
+      "name": "Web MCP",
+      "docs_url": "https://docs.brightdata.com/ai/mcp-server/overview.md",
+      "kind": "product"
+    },
+    {
+      "category": "pricing",
+      "name": "Pricing overview",
+      "docs_url": "https://brightdata.com/pricing",
+      "kind": "pricing",
+      "notes": "Pay-as-you-go and monthly plans per product line"
+    },
+    {
+      "category": "pricing",
+      "name": "Web Scraper API pricing",
+      "docs_url": "https://brightdata.com/pricing/web-scraper",
+      "kind": "pricing"
+    },
+    {
+      "category": "pricing",
+      "name": "Web Unlocker pricing",
+      "docs_url": "https://brightdata.com/pricing/web-unlocker",
+      "kind": "pricing"
+    },
+    {
+      "category": "pricing",
+      "name": "SERP API pricing",
+      "docs_url": "https://brightdata.com/pricing/serp-api",
+      "kind": "pricing"
+    },
+    {
+      "category": "pricing",
+      "name": "Proxy networks pricing",
+      "docs_url": "https://brightdata.com/pricing/proxy-network",
+      "kind": "pricing"
+    },
+    {
+      "category": "pricing",
+      "name": "Datasets pricing",
+      "docs_url": "https://brightdata.com/pricing/datasets",
+      "kind": "pricing"
+    },
+    {
+      "category": "docs",
+      "name": "Account Management",
+      "docs_url": "https://docs.brightdata.com/account-management-quickstart.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "ai",
+      "name": "Agent Web Access",
+      "docs_url": "https://docs.brightdata.com/ai/agents.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "ai",
+      "name": "Answer Engine",
+      "docs_url": "https://docs.brightdata.com/ai/answer-engine.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "ai",
+      "name": "Data Enrichment Agent Quickstart",
+      "docs_url": "https://docs.brightdata.com/ai/cookbooks/data-enrichment.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "ai",
+      "name": "Sales Intelligence with Haystack",
+      "docs_url": "https://docs.brightdata.com/ai/cookbooks/haystack-sales-intelligence.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "ai",
+      "name": "Deep Research",
+      "docs_url": "https://docs.brightdata.com/ai/deep-research.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "ai",
+      "name": "Data Enrichment",
+      "docs_url": "https://docs.brightdata.com/ai/enrichment.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "mcp-agents",
+      "name": "Query Bright Data Docs from Your Agent",
+      "docs_url": "https://docs.brightdata.com/ai/for-agents/docs-mcp.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "mcp-agents",
+      "name": "LLM-Friendly Documentation References",
+      "docs_url": "https://docs.brightdata.com/ai/for-agents/llm-references.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "mcp-agents",
+      "name": "Bright Data for AI Coding Agents",
+      "docs_url": "https://docs.brightdata.com/ai/for-agents/overview.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "mcp-agents",
+      "name": "Bright Data Skills for Coding Agents",
+      "docs_url": "https://docs.brightdata.com/ai/for-agents/skills.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "ai",
+      "name": "Web Data Infrastructure for AI",
+      "docs_url": "https://docs.brightdata.com/ai/introduction.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "ai",
+      "name": "LLM Grounding & Evaluation",
+      "docs_url": "https://docs.brightdata.com/ai/llm-grounding.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "ai",
+      "name": "Web MCP Quickstart",
+      "docs_url": "https://docs.brightdata.com/ai/mcp-server-quickstart.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "mcp-agents",
+      "name": "FAQ: MCP",
+      "docs_url": "https://docs.brightdata.com/ai/mcp-server/faqs.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "mcp-agents",
+      "name": "Agent Builder MCP Server Integration",
+      "docs_url": "https://docs.brightdata.com/ai/mcp-server/integrations/agent-builder.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "mcp-agents",
+      "name": "OpenAI's ChatGPT MCP Server Integration",
+      "docs_url": "https://docs.brightdata.com/ai/mcp-server/integrations/chat-gpt.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "mcp-agents",
+      "name": "Claude Desktop Integration",
+      "docs_url": "https://docs.brightdata.com/ai/mcp-server/integrations/claude.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "mcp-agents",
+      "name": "Claude Code MCP Server Integration",
+      "docs_url": "https://docs.brightdata.com/ai/mcp-server/integrations/claude-code.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "mcp-agents",
+      "name": "Cloudflare Agents SDK Integration",
+      "docs_url": "https://docs.brightdata.com/ai/mcp-server/integrations/cloudflare-agents.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "mcp-agents",
+      "name": "CrewAI Integration",
+      "docs_url": "https://docs.brightdata.com/ai/mcp-server/integrations/crewai.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "mcp-agents",
+      "name": "Cursor MCP Server Integration",
+      "docs_url": "https://docs.brightdata.com/ai/mcp-server/integrations/cursor.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "mcp-agents",
+      "name": "Google ADK Integration",
+      "docs_url": "https://docs.brightdata.com/ai/mcp-server/integrations/google-adk.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "mcp-agents",
+      "name": "LangChain Integration",
+      "docs_url": "https://docs.brightdata.com/ai/mcp-server/integrations/langchain.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "mcp-agents",
+      "name": "LlamaIndex Integration",
+      "docs_url": "https://docs.brightdata.com/ai/mcp-server/integrations/llamaindex.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "mcp-agents",
+      "name": "How to Set Up the Web MCP with n8n",
+      "docs_url": "https://docs.brightdata.com/ai/mcp-server/integrations/n8n.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "mcp-agents",
+      "name": "NVIDIA NeMo Agent Toolkit Integration",
+      "docs_url": "https://docs.brightdata.com/ai/mcp-server/integrations/nvidia-nemo.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "mcp-agents",
+      "name": "OpenAI SDK Integration",
+      "docs_url": "https://docs.brightdata.com/ai/mcp-server/integrations/openai.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "mcp-agents",
+      "name": "MCP server integrations overview",
+      "docs_url": "https://docs.brightdata.com/ai/mcp-server/integrations/overview.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "mcp-agents",
+      "name": "Snowflake Integration",
+      "docs_url": "https://docs.brightdata.com/ai/mcp-server/integrations/snowflake.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "mcp-agents",
+      "name": "Vapi AI MCP Server Integration",
+      "docs_url": "https://docs.brightdata.com/ai/mcp-server/integrations/vapi.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "mcp-agents",
+      "name": "VS Code MCP Server Integration",
+      "docs_url": "https://docs.brightdata.com/ai/mcp-server/integrations/vscode.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "mcp-agents",
+      "name": "Local MCP server advanced configuration",
+      "docs_url": "https://docs.brightdata.com/ai/mcp-server/local/advanced.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "mcp-agents",
+      "name": "How to Set Up Local (Self-hosted) MCP",
+      "docs_url": "https://docs.brightdata.com/ai/mcp-server/local/quickstart.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "mcp-agents",
+      "name": "Remote MCP server advanced configuration",
+      "docs_url": "https://docs.brightdata.com/ai/mcp-server/remote/advanced.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "mcp-agents",
+      "name": "How to Get Started with Remote MCP Server",
+      "docs_url": "https://docs.brightdata.com/ai/mcp-server/remote/quickstart.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "mcp-agents",
+      "name": "Tools",
+      "docs_url": "https://docs.brightdata.com/ai/mcp-server/tools.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "mcp-agents",
+      "name": "TOON Format",
+      "docs_url": "https://docs.brightdata.com/ai/mcp-server/toon.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "mcp-agents",
+      "name": "MCP Usage Examples",
+      "docs_url": "https://docs.brightdata.com/ai/mcp-server/usage-examples.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "ai",
+      "name": "Training Data for AI Models",
+      "docs_url": "https://docs.brightdata.com/ai/training.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "api-reference",
+      "name": "Python SDK",
+      "docs_url": "https://docs.brightdata.com/api-reference/SDK.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "api-reference",
+      "name": "JavaScript SDK",
+      "docs_url": "https://docs.brightdata.com/api-reference/SDK-JS.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "account",
+      "name": "Add Static IP(s)",
+      "docs_url": "https://docs.brightdata.com/api-reference/account-management-api/Add_Static_Datacenter_ISP_IPs.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "account",
+      "name": "Add a Zone",
+      "docs_url": "https://docs.brightdata.com/api-reference/account-management-api/Add_a_Zone.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "account",
+      "name": "Change Account Status",
+      "docs_url": "https://docs.brightdata.com/api-reference/account-management-api/Change_account_status.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "account",
+      "name": "Cost breakdown export",
+      "docs_url": "https://docs.brightdata.com/api-reference/account-management-api/Export_cost_breakdown.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "account",
+      "name": "Get account available countries",
+      "docs_url": "https://docs.brightdata.com/api-reference/account-management-api/Get_Available_Countries.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "account",
+      "name": "Zone Statistics",
+      "docs_url": "https://docs.brightdata.com/api-reference/account-management-api/Get_Zone_Static_Datacenter_ISP_IPs.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "account",
+      "name": "Zone info",
+      "docs_url": "https://docs.brightdata.com/api-reference/account-management-api/Get_Zone_info.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "account",
+      "name": "Zone Password",
+      "docs_url": "https://docs.brightdata.com/api-reference/account-management-api/Get_Zone_passwords.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "account",
+      "name": "Zone Permission",
+      "docs_url": "https://docs.brightdata.com/api-reference/account-management-api/Get_Zone_permissions.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "account",
+      "name": "Zone status",
+      "docs_url": "https://docs.brightdata.com/api-reference/account-management-api/Get_Zone_status.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "account",
+      "name": "Account status",
+      "docs_url": "https://docs.brightdata.com/api-reference/account-management-api/Get_account_status.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "account",
+      "name": "Active Zones",
+      "docs_url": "https://docs.brightdata.com/api-reference/account-management-api/Get_active_Zones.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "account",
+      "name": "Get available dedicated IPs per Zone",
+      "docs_url": "https://docs.brightdata.com/api-reference/account-management-api/Get_all_available_dedicated_residential_IPs_per_Zone.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "account",
+      "name": "Available Datacenter and ISP IPs",
+      "docs_url": "https://docs.brightdata.com/api-reference/account-management-api/Get_amount_of_available_Datacenter_and_ISP_IPs.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "account",
+      "name": "Get Country Cities",
+      "docs_url": "https://docs.brightdata.com/api-reference/account-management-api/Get_country_cities.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "account",
+      "name": "Get current service status",
+      "docs_url": "https://docs.brightdata.com/api-reference/account-management-api/Get_current_service_status.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "account",
+      "name": "List static network cities by country",
+      "docs_url": "https://docs.brightdata.com/api-reference/account-management-api/Get_list_of_available_cities_of_static_network_per_country.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "account",
+      "name": "Live status of Static Zone",
+      "docs_url": "https://docs.brightdata.com/api-reference/account-management-api/Get_live_status_of_Static_Datacenter_ISP_Zone_and_IPs_with_connectivity_problem.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "account",
+      "name": "Recent IPs attempting to use your Zone",
+      "docs_url": "https://docs.brightdata.com/api-reference/account-management-api/Get_recent_IPs_attempting_to_use_your_Zone.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "account",
+      "name": "Available Datacenter & ISP IPs/Zone",
+      "docs_url": "https://docs.brightdata.com/api-reference/account-management-api/Get_the_available_Data_center_ISP_IPs_per_Zone.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "account",
+      "name": "Bandwidth stats for a zone",
+      "docs_url": "https://docs.brightdata.com/api-reference/account-management-api/Get_the_bandwidth_stats_for_a_Zone.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "account",
+      "name": "Bandwidth stats for all your zones",
+      "docs_url": "https://docs.brightdata.com/api-reference/account-management-api/Get_the_bandwidth_stats_for_all_your_Zones.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "account",
+      "name": "Total cost & bandwidth for a zone",
+      "docs_url": "https://docs.brightdata.com/api-reference/account-management-api/Get_the_total_cost_and_bandwidth_stats_for_a_Zone.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "account",
+      "name": "Total Balance",
+      "docs_url": "https://docs.brightdata.com/api-reference/account-management-api/Get_total_balance_through_API.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "account",
+      "name": "Migrate Static IPs between zones",
+      "docs_url": "https://docs.brightdata.com/api-reference/account-management-api/Migrate_Static_Datacenter_ISP_IPs_between_zones.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "account",
+      "name": "Refresh Static IPs (Datacenter/ISP)",
+      "docs_url": "https://docs.brightdata.com/api-reference/account-management-api/Refresh_Static_Datacenter_ISP_IPs.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "account",
+      "name": "Refresh dedicated residential IPs",
+      "docs_url": "https://docs.brightdata.com/api-reference/account-management-api/Refresh_dedicated_residential_IPs.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "account",
+      "name": "Remove Static IPs (Datacenter/ISP)",
+      "docs_url": "https://docs.brightdata.com/api-reference/account-management-api/Remove_Static_Datacenter_ISP_IPs.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "account",
+      "name": "Remove a Zone",
+      "docs_url": "https://docs.brightdata.com/api-reference/account-management-api/Remove_Zone.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "account",
+      "name": "Remove dedicated residential IPs",
+      "docs_url": "https://docs.brightdata.com/api-reference/account-management-api/Remove_dedicated_residential_IPs.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "account",
+      "name": "Switch Automatic Failover",
+      "docs_url": "https://docs.brightdata.com/api-reference/account-management-api/Switch_100_uptime_ON_OFF_in_a_Static_zone.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "account",
+      "name": "Turn on/off Zone",
+      "docs_url": "https://docs.brightdata.com/api-reference/account-management-api/Turn_on_off_Zone.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "account",
+      "name": "Add Zone Password",
+      "docs_url": "https://docs.brightdata.com/api-reference/account-management-api/add-zone-password.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "account",
+      "name": "Allowlist IP(s)",
+      "docs_url": "https://docs.brightdata.com/api-reference/account-management-api/allowlist-ip.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "account",
+      "name": "Allowlist/Denylist Domain(s)",
+      "docs_url": "https://docs.brightdata.com/api-reference/account-management-api/allowlist-or-denylist-domains.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "account",
+      "name": "Denylist IP(s)",
+      "docs_url": "https://docs.brightdata.com/api-reference/account-management-api/denylist-ip.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "account",
+      "name": "Domain Consumption",
+      "docs_url": "https://docs.brightdata.com/api-reference/account-management-api/domain-consumption.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "account",
+      "name": "All Zones",
+      "docs_url": "https://docs.brightdata.com/api-reference/account-management-api/get-all-zones.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "account",
+      "name": "Get Proxies Pending Replacement",
+      "docs_url": "https://docs.brightdata.com/api-reference/account-management-api/get-proxies-pending-replacement.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "account",
+      "name": "Remove domain from allow/denylist",
+      "docs_url": "https://docs.brightdata.com/api-reference/account-management-api/remove-domain-from-zone-allowlist-or-denylist.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "account",
+      "name": "Remove IP from Zone allowlist",
+      "docs_url": "https://docs.brightdata.com/api-reference/account-management-api/remove-ip-from-zone-allowlist.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "account",
+      "name": "Remove IP from Zone denylist",
+      "docs_url": "https://docs.brightdata.com/api-reference/account-management-api/remove-ip-from-zone-denylist.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "account",
+      "name": "Remove Zone Password",
+      "docs_url": "https://docs.brightdata.com/api-reference/account-management-api/remove-zone-password.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "account",
+      "name": "List of allowlisted IPs for a zone",
+      "docs_url": "https://docs.brightdata.com/api-reference/account-management-api/zone-ip-allowlist.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "account",
+      "name": "List of denylisted IPs for a zone",
+      "docs_url": "https://docs.brightdata.com/api-reference/account-management-api/zone-ip-denylist.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "archive",
+      "name": "Deliver snapshot to S3 or Azure Blob",
+      "docs_url": "https://docs.brightdata.com/api-reference/archive-api/deliver-to-cloud.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "archive",
+      "name": "Get All Search Statuses",
+      "docs_url": "https://docs.brightdata.com/api-reference/archive-api/get-all-search-statuses.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "archive",
+      "name": "Get the Statuses of all Data Snapshots",
+      "docs_url": "https://docs.brightdata.com/api-reference/archive-api/get-all-snapshots-statuses.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "archive",
+      "name": "Get Search Status",
+      "docs_url": "https://docs.brightdata.com/api-reference/archive-api/get-search-status.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "archive",
+      "name": "Get Status of Data Snapshot",
+      "docs_url": "https://docs.brightdata.com/api-reference/archive-api/get-snapshot-status.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "archive",
+      "name": "Run a Search",
+      "docs_url": "https://docs.brightdata.com/api-reference/archive-api/run-a-search.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "api-reference",
+      "name": "Authentication",
+      "docs_url": "https://docs.brightdata.com/api-reference/authentication.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "browser",
+      "name": "Get Browser Session",
+      "docs_url": "https://docs.brightdata.com/api-reference/browser-api/get-session.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "deep-lookup",
+      "name": "Cancel Request",
+      "docs_url": "https://docs.brightdata.com/api-reference/deep-lookup/cancel-request.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "deep-lookup",
+      "name": "Create Preview",
+      "docs_url": "https://docs.brightdata.com/api-reference/deep-lookup/create-preview.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "deep-lookup",
+      "name": "Download Results",
+      "docs_url": "https://docs.brightdata.com/api-reference/deep-lookup/download-results.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "deep-lookup",
+      "name": "Enhance Query",
+      "docs_url": "https://docs.brightdata.com/api-reference/deep-lookup/enhance-query.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "deep-lookup",
+      "name": "Enrich Column",
+      "docs_url": "https://docs.brightdata.com/api-reference/deep-lookup/enrich-column.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "deep-lookup",
+      "name": "Get Preview Data",
+      "docs_url": "https://docs.brightdata.com/api-reference/deep-lookup/get-preview-data.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "deep-lookup",
+      "name": "Get Request Data",
+      "docs_url": "https://docs.brightdata.com/api-reference/deep-lookup/get-request-data.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "deep-lookup",
+      "name": "Get Request Status",
+      "docs_url": "https://docs.brightdata.com/api-reference/deep-lookup/get-request-status.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "deep-lookup",
+      "name": "Deep Lookup API overview",
+      "docs_url": "https://docs.brightdata.com/api-reference/deep-lookup/overview.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "deep-lookup",
+      "name": "Trigger Full Request",
+      "docs_url": "https://docs.brightdata.com/api-reference/deep-lookup/trigger-full-request.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "discover",
+      "name": "Discover API",
+      "docs_url": "https://docs.brightdata.com/api-reference/discover/overview.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "discover",
+      "name": "Retrieve Results",
+      "docs_url": "https://docs.brightdata.com/api-reference/discover/retrieve-results.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "marketplace",
+      "name": "Bulk update view delivery settings",
+      "docs_url": "https://docs.brightdata.com/api-reference/marketplace-dataset-api/bulk-update-view-delivery-settings.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "marketplace",
+      "name": "Deliver Snapshot",
+      "docs_url": "https://docs.brightdata.com/api-reference/marketplace-dataset-api/deliver-snapshot.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "marketplace",
+      "name": "Snapshot Content",
+      "docs_url": "https://docs.brightdata.com/api-reference/marketplace-dataset-api/download-the-file-by-snapshot_id.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "marketplace",
+      "name": "Filter Dataset (BETA)",
+      "docs_url": "https://docs.brightdata.com/api-reference/marketplace-dataset-api/filter-dataset.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "marketplace",
+      "name": "Filter Dataset (JSON or File Uploads)",
+      "docs_url": "https://docs.brightdata.com/api-reference/marketplace-dataset-api/filter-dataset-with-csv-json-files.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "marketplace",
+      "name": "Get Dataset Metadata",
+      "docs_url": "https://docs.brightdata.com/api-reference/marketplace-dataset-api/get-dataset-metadata.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "marketplace",
+      "name": "Get dataset views",
+      "docs_url": "https://docs.brightdata.com/api-reference/marketplace-dataset-api/get-dataset-views.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "marketplace",
+      "name": "Get delivery options",
+      "docs_url": "https://docs.brightdata.com/api-reference/marketplace-dataset-api/get-delivery-options.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "marketplace",
+      "name": "Get destination type schema",
+      "docs_url": "https://docs.brightdata.com/api-reference/marketplace-dataset-api/get-destination-type-schema.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "marketplace",
+      "name": "Get Snapshot Metadata",
+      "docs_url": "https://docs.brightdata.com/api-reference/marketplace-dataset-api/get-snapshot-meta.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "marketplace",
+      "name": "Get Snapshot Parts",
+      "docs_url": "https://docs.brightdata.com/api-reference/marketplace-dataset-api/get-snapshot-parts.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "marketplace",
+      "name": "Get view delivery settings",
+      "docs_url": "https://docs.brightdata.com/api-reference/marketplace-dataset-api/get-view-delivery-settings.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "marketplace",
+      "name": "Troubleshooting",
+      "docs_url": "https://docs.brightdata.com/api-reference/marketplace-dataset-api/troubleshooting.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "marketplace",
+      "name": "Update view delivery settings",
+      "docs_url": "https://docs.brightdata.com/api-reference/marketplace-dataset-api/update-view-delivery-settings.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "api-reference",
+      "name": "Bright Data API Postman collection",
+      "docs_url": "https://docs.brightdata.com/api-reference/postman-collection.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "proxy",
+      "name": "Add a User",
+      "docs_url": "https://docs.brightdata.com/api-reference/proxy-manager/add_a_user.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "proxy",
+      "name": "Allowlist IPs",
+      "docs_url": "https://docs.brightdata.com/api-reference/proxy-manager/allowlist-ips.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "proxy",
+      "name": "Ban an IP (All Ports)",
+      "docs_url": "https://docs.brightdata.com/api-reference/proxy-manager/ban_an_ip_for_all_ports.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "proxy",
+      "name": "Ban an IP",
+      "docs_url": "https://docs.brightdata.com/api-reference/proxy-manager/ban_an_ip_single_.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "proxy",
+      "name": "Ban multiple IPs (array)",
+      "docs_url": "https://docs.brightdata.com/api-reference/proxy-manager/ban_ips_array_.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "proxy",
+      "name": "Create new Proxy Port",
+      "docs_url": "https://docs.brightdata.com/api-reference/proxy-manager/create_a_new_proxy_port.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "proxy",
+      "name": "Delete a Proxy Port",
+      "docs_url": "https://docs.brightdata.com/api-reference/proxy-manager/delete_a_proxy_port.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "proxy",
+      "name": "Delete Proxy Ports (multiple)",
+      "docs_url": "https://docs.brightdata.com/api-reference/proxy-manager/delete_proxy_ports.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "proxy",
+      "name": "Enable SSL Analyzing (All Ports)",
+      "docs_url": "https://docs.brightdata.com/api-reference/proxy-manager/enable_ssl_analyzing_on_all_proxy_ports.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "proxy",
+      "name": "Generate API key",
+      "docs_url": "https://docs.brightdata.com/api-reference/proxy-manager/generate_token_for_token_based_authentication.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "proxy",
+      "name": "Get all users",
+      "docs_url": "https://docs.brightdata.com/api-reference/proxy-manager/get_all_users.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "proxy",
+      "name": "Get allocated gIPs in a zone",
+      "docs_url": "https://docs.brightdata.com/api-reference/proxy-manager/get_allocated_gips_in_zone.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "proxy",
+      "name": "Get allocated IPs in a zone",
+      "docs_url": "https://docs.brightdata.com/api-reference/proxy-manager/get_allocated_ips_in_zone.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "proxy",
+      "name": "Get Banned IPs",
+      "docs_url": "https://docs.brightdata.com/api-reference/proxy-manager/get_banned_ips.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "proxy",
+      "name": "Get current NodeJS version",
+      "docs_url": "https://docs.brightdata.com/api-reference/proxy-manager/get_currently_running_nodejs_version.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "proxy",
+      "name": "Get effective config of running proxies",
+      "docs_url": "https://docs.brightdata.com/api-reference/proxy-manager/get_effective_configuration_for_all_running_proxies.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "proxy",
+      "name": "Get enabled Zone's configuration",
+      "docs_url": "https://docs.brightdata.com/api-reference/proxy-manager/get_enabled_zones_configuration.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "proxy",
+      "name": "Get explicit config of proxies",
+      "docs_url": "https://docs.brightdata.com/api-reference/proxy-manager/get_explicit_configuration_of_all_or_specified_proxies.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "proxy",
+      "name": "Get general settings",
+      "docs_url": "https://docs.brightdata.com/api-reference/proxy-manager/get_general_settings.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "proxy",
+      "name": "Get HAR Logs",
+      "docs_url": "https://docs.brightdata.com/api-reference/proxy-manager/get_har_logs.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "proxy",
+      "name": "Get Proxy Manager version",
+      "docs_url": "https://docs.brightdata.com/api-reference/proxy-manager/get_proxy_manager_version.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "proxy",
+      "name": "Get Proxy Port Status",
+      "docs_url": "https://docs.brightdata.com/api-reference/proxy-manager/get_proxy_port_status.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "proxy",
+      "name": "Get Recent Status",
+      "docs_url": "https://docs.brightdata.com/api-reference/proxy-manager/get_recent_stats.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "proxy",
+      "name": "Get tail from the Log file",
+      "docs_url": "https://docs.brightdata.com/api-reference/proxy-manager/get_tail_from_the_log_file.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "proxy",
+      "name": "Get the latest Proxy Manager (PM) version",
+      "docs_url": "https://docs.brightdata.com/api-reference/proxy-manager/get_the_latest_proxy_manager_versions.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "proxy",
+      "name": "Refresh IP/gIP in a zone",
+      "docs_url": "https://docs.brightdata.com/api-reference/proxy-manager/refresh_ips_or_gips_in_zone.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "proxy",
+      "name": "Refresh Proxy Manager Port Session",
+      "docs_url": "https://docs.brightdata.com/api-reference/proxy-manager/refresh_proxy_manager_port_sessions.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "proxy",
+      "name": "Restart Proxy Manager",
+      "docs_url": "https://docs.brightdata.com/api-reference/proxy-manager/restart_proxy_manager.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "proxy",
+      "name": "Shutdown Proxy Manager",
+      "docs_url": "https://docs.brightdata.com/api-reference/proxy-manager/shutdown_proxy_manager.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "proxy",
+      "name": "Allowlist IPs to Access UI",
+      "docs_url": "https://docs.brightdata.com/api-reference/proxy-manager/ui-allowlist-ips.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "proxy",
+      "name": "Unban an IP",
+      "docs_url": "https://docs.brightdata.com/api-reference/proxy-manager/unban_an_ip.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "proxy",
+      "name": "Unban IPs (multiple)",
+      "docs_url": "https://docs.brightdata.com/api-reference/proxy-manager/unban_ips.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "proxy",
+      "name": "Update a Proxy Port",
+      "docs_url": "https://docs.brightdata.com/api-reference/proxy-manager/update_a_proxy_port.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "proxy",
+      "name": "Update General Setting",
+      "docs_url": "https://docs.brightdata.com/api-reference/proxy-manager/update_general_settings.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "proxy",
+      "name": "Upgrade Proxy Manager",
+      "docs_url": "https://docs.brightdata.com/api-reference/proxy-manager/upgrade_proxy_manager.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "proxy",
+      "name": "Request and Response C-Tag",
+      "docs_url": "https://docs.brightdata.com/api-reference/proxy/c-tag.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "proxy",
+      "name": "Configuring DNS Resolution",
+      "docs_url": "https://docs.brightdata.com/api-reference/proxy/configuring_dns_resolution.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "proxy",
+      "name": "Geolocation Targeting",
+      "docs_url": "https://docs.brightdata.com/api-reference/proxy/geolocation-targeting.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "proxy",
+      "name": "Disable peer rotation",
+      "docs_url": "https://docs.brightdata.com/api-reference/proxy/keep_same_peer_in_session.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "proxy",
+      "name": "OS Targeting",
+      "docs_url": "https://docs.brightdata.com/api-reference/proxy/os_targeting.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "proxy",
+      "name": "Request Error Handling",
+      "docs_url": "https://docs.brightdata.com/api-reference/proxy/request_error_handling.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "proxy",
+      "name": "Proxy and IP Rotation control ",
+      "docs_url": "https://docs.brightdata.com/api-reference/proxy/rotate_ips.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "proxy",
+      "name": "Select a specific gIP",
+      "docs_url": "https://docs.brightdata.com/api-reference/proxy/select_a_specific_gip.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "proxy",
+      "name": "Select a specific IP",
+      "docs_url": "https://docs.brightdata.com/api-reference/proxy/select_a_specific_ip.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "proxy",
+      "name": "Select super proxy by country",
+      "docs_url": "https://docs.brightdata.com/api-reference/proxy/select_super_proxy_in_specific_country.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "proxy",
+      "name": "Send requests directly from Super Proxy",
+      "docs_url": "https://docs.brightdata.com/api-reference/proxy/send_requests_directly_from_super_proxy.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "serp",
+      "name": "SERP async response",
+      "docs_url": "https://docs.brightdata.com/api-reference/rest-api/serp/get-results.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "serp",
+      "name": "SERP async request",
+      "docs_url": "https://docs.brightdata.com/api-reference/rest-api/serp/request.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "unlocker",
+      "name": "Unlocker async response",
+      "docs_url": "https://docs.brightdata.com/api-reference/rest-api/unlocker/get-results.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "unlocker",
+      "name": "Unlocker async request",
+      "docs_url": "https://docs.brightdata.com/api-reference/rest-api/unlocker/request.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-studio",
+      "name": "Choose a delivery type on request level",
+      "docs_url": "https://docs.brightdata.com/api-reference/scraper-studio-api/Choose_a_delivery_type_on_request_level.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-studio",
+      "name": "Receive data from real-time work scraper",
+      "docs_url": "https://docs.brightdata.com/api-reference/scraper-studio-api/Receive_data_from_real_time_work_scraper.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-studio",
+      "name": "AI Job Progress",
+      "docs_url": "https://docs.brightdata.com/api-reference/scraper-studio-api/ai-flow/ai-job-progress.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-studio",
+      "name": "Create Scraper Template",
+      "docs_url": "https://docs.brightdata.com/api-reference/scraper-studio-api/ai-flow/create-scraper-template.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-studio",
+      "name": "Understanding the AI Scraper Studio APIs",
+      "docs_url": "https://docs.brightdata.com/api-reference/scraper-studio-api/ai-flow/overview.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-studio",
+      "name": "Resume Self-Healing Job",
+      "docs_url": "https://docs.brightdata.com/api-reference/scraper-studio-api/ai-flow/resume-self-healing-job.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-studio",
+      "name": "Self-Healing Job Progress",
+      "docs_url": "https://docs.brightdata.com/api-reference/scraper-studio-api/ai-flow/self-healing-job-progress.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-studio",
+      "name": "Trigger AI Flow",
+      "docs_url": "https://docs.brightdata.com/api-reference/scraper-studio-api/ai-flow/trigger-ai-flow.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-studio",
+      "name": "Trigger Self-Healing",
+      "docs_url": "https://docs.brightdata.com/api-reference/scraper-studio-api/ai-flow/trigger-self-healing.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-studio",
+      "name": "Trigger async real-time scrape",
+      "docs_url": "https://docs.brightdata.com/api-reference/scraper-studio-api/initiate-a-realtime-job/async-realtime-job.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-studio",
+      "name": "Trigger sync real-time scrape",
+      "docs_url": "https://docs.brightdata.com/api-reference/scraper-studio-api/initiate-a-realtime-job/sync-realtime-job.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-studio",
+      "name": "Get job metadata",
+      "docs_url": "https://docs.brightdata.com/api-reference/scraper-studio-api/job-data.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-ai-search",
+      "name": "Search by Prompt",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/ai-search-apis/chatgpt-search-by-prompt.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-delivery",
+      "name": "Deliver snapshot to storage or webhook",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/delivery-apis/deliver-snapshot.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-delivery",
+      "name": "Download Snapshot",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/delivery-apis/download-snapshot.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-ecommerce",
+      "name": "Collect Products by URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/e-commerce-apis/amazon-products-collect-by-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-ecommerce",
+      "name": "Discover by Best Sellers URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/e-commerce-apis/amazon-products-discover-by-best-sellers-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-ecommerce",
+      "name": "Discover Amazon products by category URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/e-commerce-apis/amazon-products-discover-by-category-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-ecommerce",
+      "name": "Discover Amazon products by keyword",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/e-commerce-apis/amazon-products-discover-by-keyword.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-ecommerce",
+      "name": "Discover by UPC",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/e-commerce-apis/amazon-products-discover-by-upc.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-ecommerce",
+      "name": "Collect Products Global by URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/e-commerce-apis/amazon-products-global-collect-by-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-ecommerce",
+      "name": "Discover by Brand",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/e-commerce-apis/amazon-products-global-discover-by-brand.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-ecommerce",
+      "name": "Discover Amazon global by category URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/e-commerce-apis/amazon-products-global-discover-by-category-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-ecommerce",
+      "name": "Discover by Keywords",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/e-commerce-apis/amazon-products-global-discover-by-keywords.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-ecommerce",
+      "name": "Discover by Seller",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/e-commerce-apis/amazon-products-global-discover-by-seller.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-ecommerce",
+      "name": "Collect Products Search by URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/e-commerce-apis/amazon-products-search-collect-by-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-ecommerce",
+      "name": "Collect Reviews by URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/e-commerce-apis/amazon-reviews-collect-by-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-ecommerce",
+      "name": "Collect Sellers Info by URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/e-commerce-apis/amazon-sellers-info-collect-by-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-management",
+      "name": "Cancel Snapshot",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/management-apis/cancel-snapshot.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-management",
+      "name": "Get Snapshot Delivery Parts",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/management-apis/get-snapshot-delivery-parts.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-management",
+      "name": "Get Snapshot Input",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/management-apis/get-snapshot-input.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-management",
+      "name": "Get Snapshots",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/management-apis/get-snapshots.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-management",
+      "name": "Monitor Delivery",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/management-apis/monitor-delivery.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-management",
+      "name": "Rerun Snapshot",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/management-apis/rerun-snapshot.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Collect Facebook comments by URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/facebook-comments-collect-by-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Collect Company Reviews by URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/facebook-company-reviews-collect-by-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Collect Events by URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/facebook-events-collect-by-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Discover Events by URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/facebook-events-discover-by-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Discover Events by Venue",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/facebook-events-discover-by-venue.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Collect Marketplace Listings by URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/facebook-marketplace-collect-by-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Discover Marketplace Listings by Keyword",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/facebook-marketplace-discover-by-keyword.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Discover Marketplace Listings by URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/facebook-marketplace-discover-by-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Collect Pages and Profiles by URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/facebook-pages-and-profiles-collect-by-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Collect Page Posts by URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/facebook-pages-posts-collect-by-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Discover Page Posts by Username",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/facebook-pages-posts-discover-by-username.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Collect Posts by Group URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/facebook-posts-by-group-collect-by-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Collect Facebook posts by URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/facebook-posts-collect-by-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Collect Facebook profiles by URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/facebook-profiles-collect-by-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Collect Reels by Profile URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/facebook-reels-collect-by-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Collect Instagram comments by URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/instagram-comments-collect-by-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Collect Instagram posts by URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/instagram-posts-collect-by-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Discover Instagram posts by URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/instagram-posts-discover-by-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Collect Instagram profiles by URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/instagram-profiles-collect-by-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Discover by Username",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/instagram-profiles-discover-by-username.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Collect All Reels",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/instagram-reels-collect-all.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Collect Reels by URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/instagram-reels-collect-by-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Discover Instagram reels by URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/instagram-reels-discover-by-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Collect LinkedIn Companies by URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/linkedin-companies-collect-by-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Collect LinkedIn Jobs by URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/linkedin-jobs-collect-by-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Discover LinkedIn Jobs by Keyword",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/linkedin-jobs-discover-by-keyword.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Discover LinkedIn Jobs by URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/linkedin-jobs-discover-by-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Discover New LinkedIn Profiles",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/linkedin-people-discover-new-profiles.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Collect LinkedIn Posts by URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/linkedin-posts-collect-by-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Discover LinkedIn Posts by Company URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/linkedin-posts-discover-by-company-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Discover LinkedIn Posts by Profile URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/linkedin-posts-discover-by-profile-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Discover LinkedIn Posts by URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/linkedin-posts-discover-by-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Collect LinkedIn Profiles by URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/linkedin-profiles-collect-by-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Social Media Scraper APIs",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/overview.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Pinterest API Scrapers",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/pinterest.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Quora API Scrapers",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/quora.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Collect Reddit comments by URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/reddit-comments-collect-by-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Collect Reddit posts by URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/reddit-posts-collect-by-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Discover Posts by Keyword",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/reddit-posts-discover-by-keyword.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Discover Posts by Subreddit URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/reddit-posts-discover-by-subreddit-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Collect TikTok comments by URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/tiktok-comments-collect-by-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Collect Posts by Profile Fast API",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/tiktok-posts-by-profile-fast-api-collect-by-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Collect TikTok posts by URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/tiktok-posts-collect-by-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Discover TikTok posts by keyword",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/tiktok-posts-discover-by-keyword.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Discover by Profile URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/tiktok-posts-discover-by-profile-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Discover TikTok posts by URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/tiktok-posts-discover-by-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Collect TikTok profiles by URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/tiktok-profiles-collect-by-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Discover by Search URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/tiktok-profiles-discover-by-search-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Collect Shop by URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/tiktok-shop-collect-by-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Discover by Category",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/tiktok-shop-discover-by-category.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Discover TikTok Shop products by keyword",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/tiktok-shop-discover-by-keyword.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Discover by Shop",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/tiktok-shop-discover-by-shop.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Collect X (Twitter) posts by URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/twitter-posts-collect-by-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Discover Posts by Profile URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/twitter-posts-discover-by-profile-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Discover Most Recent Posts by Profile URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/twitter-posts-discover-by-profile-url-most-recent.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Discover Posts by Profiles Array",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/twitter-posts-discover-by-profiles-array.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Collect X (Twitter) profiles by URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/twitter-profiles-collect-by-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Discover Profiles by Username",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/twitter-profiles-discover-by-username.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Vimeo API Scrapers",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/vimeo.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Collect Channels by URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/youtube-channels-collect-by-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Discover Channels by Keyword",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/youtube-channels-discover-by-keyword.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Collect YouTube comments by URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/youtube-comments-collect-by-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Collect Videos by URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/youtube-videos-collect-by-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Discover Videos by Explore",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/youtube-videos-discover-by-explore.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Discover Videos by Hashtag",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/youtube-videos-discover-by-hashtag.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Discover Videos by Keyword",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/youtube-videos-discover-by-keyword.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Discover Videos by Podcast URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/youtube-videos-discover-by-podcast-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Discover Videos by Search Filters",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/youtube-videos-discover-by-search-filters.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api-social",
+      "name": "Discover Videos by URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/scrapers/social-media-apis/youtube-videos-discover-by-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "api-reference",
+      "name": "All Classification Data",
+      "docs_url": "https://docs.brightdata.com/api-reference/scraping-shield-api/all-classification-data.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "api-reference",
+      "name": "Domains by Classification",
+      "docs_url": "https://docs.brightdata.com/api-reference/scraping-shield-api/domains-by-classification-data.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "api-reference",
+      "name": "Samples by Classification",
+      "docs_url": "https://docs.brightdata.com/api-reference/scraping-shield-api/samples-by-classification-data.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "api-reference",
+      "name": "Zone by Classification",
+      "docs_url": "https://docs.brightdata.com/api-reference/scraping-shield-api/zones-by-classification-data.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "serp",
+      "name": "Google Flights async request",
+      "docs_url": "https://docs.brightdata.com/api-reference/serp/google-flights/async.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "serp",
+      "name": "Complex Search",
+      "docs_url": "https://docs.brightdata.com/api-reference/serp/google-flights/complex-search.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "serp",
+      "name": "Google Flights currency",
+      "docs_url": "https://docs.brightdata.com/api-reference/serp/google-flights/currency.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "serp",
+      "name": "Google Flights localization",
+      "docs_url": "https://docs.brightdata.com/api-reference/serp/google-flights/localization.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "serp",
+      "name": "Google Flights text search",
+      "docs_url": "https://docs.brightdata.com/api-reference/serp/google-flights/text-search.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "serp",
+      "name": "Accommodation Type",
+      "docs_url": "https://docs.brightdata.com/api-reference/serp/google-hotels/accommodation-type.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "serp",
+      "name": "Google Hotels async request",
+      "docs_url": "https://docs.brightdata.com/api-reference/serp/google-hotels/async.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "serp",
+      "name": "Google Hotels currency",
+      "docs_url": "https://docs.brightdata.com/api-reference/serp/google-hotels/currency.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "serp",
+      "name": "Dates",
+      "docs_url": "https://docs.brightdata.com/api-reference/serp/google-hotels/dates.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "serp",
+      "name": "Device Type",
+      "docs_url": "https://docs.brightdata.com/api-reference/serp/google-hotels/device-type.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "serp",
+      "name": "Free Cancellation",
+      "docs_url": "https://docs.brightdata.com/api-reference/serp/google-hotels/free-cancellation.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "serp",
+      "name": "Google Hotels localization",
+      "docs_url": "https://docs.brightdata.com/api-reference/serp/google-hotels/localization.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "serp",
+      "name": "Occupancy",
+      "docs_url": "https://docs.brightdata.com/api-reference/serp/google-hotels/occupancy.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "serp",
+      "name": "Occupancy (children)",
+      "docs_url": "https://docs.brightdata.com/api-reference/serp/google-hotels/occupancy-children.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "serp",
+      "name": "Google Hotels parsed JSON",
+      "docs_url": "https://docs.brightdata.com/api-reference/serp/google-hotels/parsed-json.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "serp",
+      "name": "Google Hotels text search",
+      "docs_url": "https://docs.brightdata.com/api-reference/serp/google-hotels/text-search.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "serp",
+      "name": "Google Lens async request",
+      "docs_url": "https://docs.brightdata.com/api-reference/serp/google-lens/async.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "serp",
+      "name": "Exact Matches",
+      "docs_url": "https://docs.brightdata.com/api-reference/serp/google-lens/exact-matches.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "serp",
+      "name": "Geo Location",
+      "docs_url": "https://docs.brightdata.com/api-reference/serp/google-lens/geo-location.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "serp",
+      "name": "Homework",
+      "docs_url": "https://docs.brightdata.com/api-reference/serp/google-lens/homework.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "serp",
+      "name": "Image URL",
+      "docs_url": "https://docs.brightdata.com/api-reference/serp/google-lens/image-url.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "serp",
+      "name": "Google Lens localization",
+      "docs_url": "https://docs.brightdata.com/api-reference/serp/google-lens/localization.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "serp",
+      "name": "Google Lens parsed JSON",
+      "docs_url": "https://docs.brightdata.com/api-reference/serp/google-lens/parsed-json.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "serp",
+      "name": "Products",
+      "docs_url": "https://docs.brightdata.com/api-reference/serp/google-lens/products.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "serp",
+      "name": "Upload File",
+      "docs_url": "https://docs.brightdata.com/api-reference/serp/google-lens/upload-file.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "serp",
+      "name": "Visual Matches",
+      "docs_url": "https://docs.brightdata.com/api-reference/serp/google-lens/visual-matches.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "serp",
+      "name": "Google Maps async request",
+      "docs_url": "https://docs.brightdata.com/api-reference/serp/google-maps/async.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "serp",
+      "name": "Coordinates",
+      "docs_url": "https://docs.brightdata.com/api-reference/serp/google-maps/coordinates.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "serp",
+      "name": "Filtering",
+      "docs_url": "https://docs.brightdata.com/api-reference/serp/google-maps/filtering.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "serp",
+      "name": "Google Maps localization",
+      "docs_url": "https://docs.brightdata.com/api-reference/serp/google-maps/localization.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "serp",
+      "name": "Google Maps pagination",
+      "docs_url": "https://docs.brightdata.com/api-reference/serp/google-maps/pagination.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "serp",
+      "name": "Google Maps parsed JSON",
+      "docs_url": "https://docs.brightdata.com/api-reference/serp/google-maps/parsed-json.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "serp",
+      "name": "Place Details",
+      "docs_url": "https://docs.brightdata.com/api-reference/serp/google-maps/place-details.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "serp",
+      "name": "Google Maps text search",
+      "docs_url": "https://docs.brightdata.com/api-reference/serp/google-maps/text-search.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "serp",
+      "name": "Google Reviews async request",
+      "docs_url": "https://docs.brightdata.com/api-reference/serp/google-reviews/async.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "serp",
+      "name": "Filter by Keyword",
+      "docs_url": "https://docs.brightdata.com/api-reference/serp/google-reviews/filter-keyword.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "serp",
+      "name": "Google Reviews localization",
+      "docs_url": "https://docs.brightdata.com/api-reference/serp/google-reviews/localization.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "serp",
+      "name": "Google Reviews pagination",
+      "docs_url": "https://docs.brightdata.com/api-reference/serp/google-reviews/pagination.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "serp",
+      "name": "Sort (Highest)",
+      "docs_url": "https://docs.brightdata.com/api-reference/serp/google-reviews/sort-highest.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "serp",
+      "name": "Sort (Lowest)",
+      "docs_url": "https://docs.brightdata.com/api-reference/serp/google-reviews/sort-lowest.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "serp",
+      "name": "Sort (Newest)",
+      "docs_url": "https://docs.brightdata.com/api-reference/serp/google-reviews/sort-newest.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "serp",
+      "name": "Google Reviews text search",
+      "docs_url": "https://docs.brightdata.com/api-reference/serp/google-reviews/text-search.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "serp",
+      "name": "AI Overview",
+      "docs_url": "https://docs.brightdata.com/api-reference/serp/google-search/ai-overview.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "serp",
+      "name": "Asynchronous Requests",
+      "docs_url": "https://docs.brightdata.com/api-reference/serp/google-search/async.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "serp",
+      "name": "Browser type",
+      "docs_url": "https://docs.brightdata.com/api-reference/serp/google-search/browser.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "serp",
+      "name": "Device (Platform)",
+      "docs_url": "https://docs.brightdata.com/api-reference/serp/google-search/device-ios.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "serp",
+      "name": "Device (Mobile/Desktop)",
+      "docs_url": "https://docs.brightdata.com/api-reference/serp/google-search/device-mobile.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "serp",
+      "name": "Geo-Location",
+      "docs_url": "https://docs.brightdata.com/api-reference/serp/google-search/geo-location.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "serp",
+      "name": "Hotel",
+      "docs_url": "https://docs.brightdata.com/api-reference/serp/google-search/hotel.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "serp",
+      "name": "Image Search",
+      "docs_url": "https://docs.brightdata.com/api-reference/serp/google-search/images.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "serp",
+      "name": "Job Search",
+      "docs_url": "https://docs.brightdata.com/api-reference/serp/google-search/jobs.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "serp",
+      "name": "Google Search localization",
+      "docs_url": "https://docs.brightdata.com/api-reference/serp/google-search/localization.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "serp",
+      "name": "Multiple requests",
+      "docs_url": "https://docs.brightdata.com/api-reference/serp/google-search/multiple-requests.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "serp",
+      "name": "News Search",
+      "docs_url": "https://docs.brightdata.com/api-reference/serp/google-search/news.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "serp",
+      "name": "Google Search pagination",
+      "docs_url": "https://docs.brightdata.com/api-reference/serp/google-search/pagination.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "serp",
+      "name": "Google Search parsed JSON",
+      "docs_url": "https://docs.brightdata.com/api-reference/serp/google-search/parsed-json.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "serp",
+      "name": "Search by Image",
+      "docs_url": "https://docs.brightdata.com/api-reference/serp/google-search/search-by-image.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "serp",
+      "name": "Shopping Search",
+      "docs_url": "https://docs.brightdata.com/api-reference/serp/google-search/shopping.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "serp",
+      "name": "Short Videos",
+      "docs_url": "https://docs.brightdata.com/api-reference/serp/google-search/short-videos.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "serp",
+      "name": "Google Search text search",
+      "docs_url": "https://docs.brightdata.com/api-reference/serp/google-search/text-search.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "serp",
+      "name": "Video Search",
+      "docs_url": "https://docs.brightdata.com/api-reference/serp/google-search/videos.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "serp",
+      "name": "Google Trends async request",
+      "docs_url": "https://docs.brightdata.com/api-reference/serp/google-trends/async.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "serp",
+      "name": "Category",
+      "docs_url": "https://docs.brightdata.com/api-reference/serp/google-trends/category.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "serp",
+      "name": "Geo",
+      "docs_url": "https://docs.brightdata.com/api-reference/serp/google-trends/geo.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "serp",
+      "name": "Google Trends localization",
+      "docs_url": "https://docs.brightdata.com/api-reference/serp/google-trends/localization.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "serp",
+      "name": "Search Type",
+      "docs_url": "https://docs.brightdata.com/api-reference/serp/google-trends/search-type.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "serp",
+      "name": "Google Trends text search",
+      "docs_url": "https://docs.brightdata.com/api-reference/serp/google-trends/text-search.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "serp",
+      "name": "Time Range",
+      "docs_url": "https://docs.brightdata.com/api-reference/serp/google-trends/time-range.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "api-reference",
+      "name": "Terminology",
+      "docs_url": "https://docs.brightdata.com/api-reference/terminology.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "api-reference",
+      "name": "Send your first Request",
+      "docs_url": "https://docs.brightdata.com/api-reference/unlocker/sending_first_request.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Archive",
+      "docs_url": "https://docs.brightdata.com/archive-quickstart.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Browser API",
+      "docs_url": "https://docs.brightdata.com/browser-api-quickstart.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Browser Extension",
+      "docs_url": "https://docs.brightdata.com/browser-extension-quickstart.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Bright Data CLI quickstart",
+      "docs_url": "https://docs.brightdata.com/cli-quickstart.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Command Reference",
+      "docs_url": "https://docs.brightdata.com/cli/commands.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Usage Examples",
+      "docs_url": "https://docs.brightdata.com/cli/examples.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Bright Data CLI FAQs",
+      "docs_url": "https://docs.brightdata.com/cli/faqs.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Installation & Setup",
+      "docs_url": "https://docs.brightdata.com/cli/installation.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Bright Data CLI",
+      "docs_url": "https://docs.brightdata.com/cli/overview.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Crawl API quickstart",
+      "docs_url": "https://docs.brightdata.com/crawl-api-quickstart.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Managed Services quickstart",
+      "docs_url": "https://docs.brightdata.com/custom-dataset-quickstart.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Data Center",
+      "docs_url": "https://docs.brightdata.com/data-center-quickstart.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Dataset Marketplace",
+      "docs_url": "https://docs.brightdata.com/dataset-marketplace-quickstart.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "marketplace",
+      "name": "Archive API reference",
+      "docs_url": "https://docs.brightdata.com/datasets/archive/api-reference.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "marketplace",
+      "name": "How data range affects delivery time",
+      "docs_url": "https://docs.brightdata.com/datasets/archive/data-range-vs-delivery-time.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "marketplace",
+      "name": "FAQ: Archive API",
+      "docs_url": "https://docs.brightdata.com/datasets/archive/faqs.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "marketplace",
+      "name": "Web Archive Overview",
+      "docs_url": "https://docs.brightdata.com/datasets/archive/overview.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "marketplace",
+      "name": "Data validation for Customers",
+      "docs_url": "https://docs.brightdata.com/datasets/data-validation/data-validation-for-customers.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "marketplace",
+      "name": "Data validation for Partners",
+      "docs_url": "https://docs.brightdata.com/datasets/data-validation/data-validation-for-partners.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "marketplace",
+      "name": "Code Examples",
+      "docs_url": "https://docs.brightdata.com/datasets/deep-lookup/code-examples.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "marketplace",
+      "name": "Error Handling",
+      "docs_url": "https://docs.brightdata.com/datasets/deep-lookup/errors.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "marketplace",
+      "name": "Deep Lookup Documentation",
+      "docs_url": "https://docs.brightdata.com/datasets/deep-lookup/overview.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "marketplace",
+      "name": "Deep Lookup - Pricing",
+      "docs_url": "https://docs.brightdata.com/datasets/deep-lookup/pricing.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "marketplace",
+      "name": "Data Feeds",
+      "docs_url": "https://docs.brightdata.com/datasets/introduction.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "marketplace",
+      "name": "Customization and filtering",
+      "docs_url": "https://docs.brightdata.com/datasets/marketplace/customization-and-filtering.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "marketplace",
+      "name": "Marketplace data delivery",
+      "docs_url": "https://docs.brightdata.com/datasets/marketplace/data-delivery-and-export.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "marketplace",
+      "name": "Dataset View",
+      "docs_url": "https://docs.brightdata.com/datasets/marketplace/dataset-view.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "marketplace",
+      "name": "Dataset Marketplace FAQs",
+      "docs_url": "https://docs.brightdata.com/datasets/marketplace/faqs.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "marketplace",
+      "name": "Marketplace fill rates",
+      "docs_url": "https://docs.brightdata.com/datasets/marketplace/fill-rates-and-statistics.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "marketplace",
+      "name": "Filter dataset by API",
+      "docs_url": "https://docs.brightdata.com/datasets/marketplace/filter-dataset-by-api.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "marketplace",
+      "name": "Pricing",
+      "docs_url": "https://docs.brightdata.com/datasets/marketplace/pricing.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "marketplace",
+      "name": "Purchase Options",
+      "docs_url": "https://docs.brightdata.com/datasets/marketplace/purchase-options.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "marketplace",
+      "name": "Build a scraper with the AI Agent",
+      "docs_url": "https://docs.brightdata.com/datasets/scraper-studio/ai-agent.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "marketplace",
+      "name": "Web scraping basics in Scraper Studio",
+      "docs_url": "https://docs.brightdata.com/datasets/scraper-studio/basics-of-web-scraping.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "marketplace",
+      "name": "Scraper Studio IDE best practices",
+      "docs_url": "https://docs.brightdata.com/datasets/scraper-studio/best-practices.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "marketplace",
+      "name": "Build a scraper with the Bright Data CLI",
+      "docs_url": "https://docs.brightdata.com/datasets/scraper-studio/build-with-the-cli.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "marketplace",
+      "name": "Scraper Studio coding agent prompts",
+      "docs_url": "https://docs.brightdata.com/datasets/scraper-studio/coding-agent-prompts.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "marketplace",
+      "name": "Complete Scraper Studio IDE examples",
+      "docs_url": "https://docs.brightdata.com/datasets/scraper-studio/complete-examples.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "marketplace",
+      "name": "Develop a scraper with the IDE",
+      "docs_url": "https://docs.brightdata.com/datasets/scraper-studio/develop-a-scraper.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "marketplace",
+      "name": "Scraper Studio FAQs",
+      "docs_url": "https://docs.brightdata.com/datasets/scraper-studio/faqs.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "marketplace",
+      "name": "Scraper Studio dashboard features",
+      "docs_url": "https://docs.brightdata.com/datasets/scraper-studio/features.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "marketplace",
+      "name": "Scraper Studio functions reference",
+      "docs_url": "https://docs.brightdata.com/datasets/scraper-studio/functions.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "marketplace",
+      "name": "Initiate collection and delivery",
+      "docs_url": "https://docs.brightdata.com/datasets/scraper-studio/initiate-collection-and-delivery-options.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "marketplace",
+      "name": "Input and output schema",
+      "docs_url": "https://docs.brightdata.com/datasets/scraper-studio/input-and-output-schema.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "marketplace",
+      "name": "When to use Scraper Studio",
+      "docs_url": "https://docs.brightdata.com/datasets/scraper-studio/introduction.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "marketplace",
+      "name": "Bright Data Scraper Studio API quickstart",
+      "docs_url": "https://docs.brightdata.com/datasets/scraper-studio/quickstart.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "marketplace",
+      "name": "Scraper Studio IDE interface reference",
+      "docs_url": "https://docs.brightdata.com/datasets/scraper-studio/scraper-studio-ide-interface.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "marketplace",
+      "name": "Fix scrapers with the Self-Healing tool",
+      "docs_url": "https://docs.brightdata.com/datasets/scraper-studio/self-healing-tool.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "marketplace",
+      "name": "Scraper Studio specifications",
+      "docs_url": "https://docs.brightdata.com/datasets/scraper-studio/specifications.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "marketplace",
+      "name": "Scraper Studio video tutorials",
+      "docs_url": "https://docs.brightdata.com/datasets/scraper-studio/videos.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "marketplace",
+      "name": "WARC snapshots in Scraper Studio",
+      "docs_url": "https://docs.brightdata.com/datasets/scraper-studio/warc-ide.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "marketplace",
+      "name": "Scraper Studio worker types",
+      "docs_url": "https://docs.brightdata.com/datasets/scraper-studio/worker-types.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Async Amazon Data Collection",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/amazon/async-requests.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Amazon Data Delivery to Amazon S3",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/amazon/data-delivery/amazon-s3.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Amazon Data Delivery via Webhook",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/amazon/data-delivery/webhooks.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Amazon Scraper API",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/amazon/introduction.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Amazon Scraper Quickstart",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/amazon/quickstart.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Send Your First Amazon API Request",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/amazon/send-first-request.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Async ChatGPT Search Collection",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/chatgpt/async-requests.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "ChatGPT Data Delivery to Amazon S3",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/chatgpt/data-delivery/amazon-s3.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "ChatGPT Data Delivery via Webhook",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/chatgpt/data-delivery/webhooks.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "ChatGPT Scraper API",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/chatgpt/introduction.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "ChatGPT Scraper Quickstart",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/chatgpt/quickstart.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Send Your First ChatGPT Search Request",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/chatgpt/send-first-request.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Query fan-out and web search control",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/concepts/query-fan-out.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Understanding sync vs. async requests",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/concepts/sync-vs-async.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Web Scraper API vs DIY scraping",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/concepts/web-scraper-api-vs-diy.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Async Batch Requests for Facebook",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/facebook/async-requests.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Facebook Data Delivery to Amazon S3",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/facebook/data-delivery/amazon-s3.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Facebook Data Delivery via Webhook",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/facebook/data-delivery/webhooks.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Facebook Scraper API",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/facebook/introduction.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Facebook Scraper Quickstart",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/facebook/quickstart.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Send Your First Facebook API Request",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/facebook/send-first-request.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "How to scrape Google data in bulk",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/google/async-requests.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "How to deliver Google data to Amazon S3",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/google/data-delivery/amazon-s3.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "How to receive Google data via webhooks",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/google/data-delivery/webhooks.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Google Scraper API",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/google/introduction.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Google Scraper Quickstart",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/google/quickstart.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Send Your First Google API Request",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/google/send-first-request.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "How to scrape Instagram data in bulk",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/instagram/async-requests.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Instagram Data Delivery to Amazon S3",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/instagram/data-delivery/amazon-s3.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Instagram Data Delivery via Webhook",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/instagram/data-delivery/webhooks.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Instagram Scraper API",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/instagram/introduction.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Instagram Scraper Quickstart",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/instagram/quickstart.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Send Your First Instagram API Request",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/instagram/send-first-request.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "How to scrape LinkedIn data in bulk",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/linkedin/async-requests.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "How to deliver LinkedIn data to Amazon S3",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/linkedin/data-delivery/amazon-s3.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "How to receive LinkedIn data via webhooks",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/linkedin/data-delivery/webhooks.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "LinkedIn Scraper API",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/linkedin/introduction.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "LinkedIn Scraper Quickstart",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/linkedin/quickstart.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Send Your First LinkedIn API Request",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/linkedin/send-first-request.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Managed Services",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/managed-services.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Scrapers",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/overview.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "How to scrape Reddit data in bulk",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/reddit/async-requests.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "How to deliver Reddit data to Amazon S3",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/reddit/data-delivery/amazon-s3.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "How to receive Reddit data via webhooks",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/reddit/data-delivery/webhooks.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Reddit Scraper API",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/reddit/introduction.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Reddit Scraper Quickstart",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/reddit/quickstart.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Send Your First Reddit API Request",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/reddit/send-first-request.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "AI Web Scrapers Documentation",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/scrapers-library/ai-scrapers.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Scrapers library API reference",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/scrapers-library/api-reference.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Custom inputs",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/scrapers-library/custom-inputs.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Deadline Feature",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/scrapers-library/deadline-feature.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Delivery Options",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/scrapers-library/delivery-options.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Error codes by Endpoint",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/scrapers-library/error-list-by-endpoint.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Scrapers FAQs",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/scrapers-library/faqs.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Clay integration",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/scrapers-library/integrations/clay.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Scrapers Library overview",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/scrapers-library/overview.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Scrapers - Quick Start",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/scrapers-library/quickstart.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Streamed and file delivery",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/scrapers-library/stream-and-file-delivery.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Success Rate alerts for Scrapers",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/scrapers-library/success-rate.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Working with Sources in AI Scrapers",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/scrapers-library/working-with-sources.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Async TikTok Data Collection",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/tiktok/async-requests.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "TikTok Data Delivery to Amazon S3",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/tiktok/data-delivery/amazon-s3.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "TikTok Data Delivery via Webhook",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/tiktok/data-delivery/webhooks.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "TikTok Scraper API",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/tiktok/introduction.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "TikTok Scraper Quickstart",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/tiktok/quickstart.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Send Your First TikTok API Request",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/tiktok/send-first-request.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Build a daily Amazon price monitor",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/tutorials/amazon-price-monitor.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Send LinkedIn profiles to your CRM",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/tutorials/linkedin-to-crm.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Build a keyword social listener",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/tutorials/social-listener.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Async Batch Requests for X (Twitter)",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/twitter/async-requests.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "X (Twitter) Data Delivery to Amazon S3",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/twitter/data-delivery/amazon-s3.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "X (Twitter) Data Delivery via Webhook",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/twitter/data-delivery/webhooks.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "X (Twitter) Scraper API",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/twitter/introduction.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "X (Twitter) Scraper Quickstart",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/twitter/quickstart.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Send Your First X (Twitter) API Request",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/twitter/send-first-request.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Async Batch Requests for YouTube",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/youtube/async-requests.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "YouTube Data Delivery to Amazon S3",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/youtube/data-delivery/amazon-s3.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "YouTube Data Delivery via Webhook",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/youtube/data-delivery/webhooks.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "YouTube Scraper API",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/youtube/introduction.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "YouTube Scraper Quickstart",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/youtube/quickstart.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "scraper-api",
+      "name": "Send Your First YouTube API Request",
+      "docs_url": "https://docs.brightdata.com/datasets/scrapers/youtube/send-first-request.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Billing",
+      "docs_url": "https://docs.brightdata.com/general/account/billing-and-pricing/billing.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "About the Bright Rewards Program",
+      "docs_url": "https://docs.brightdata.com/general/account/billing-and-pricing/bright-rewards-program.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Track Your Usage with Costs Explorer",
+      "docs_url": "https://docs.brightdata.com/general/account/billing-and-pricing/costs-explorer.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Billing and pricing FAQs",
+      "docs_url": "https://docs.brightdata.com/general/account/billing-and-pricing/faqs.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Free tier",
+      "docs_url": "https://docs.brightdata.com/general/account/billing-and-pricing/free-tier.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Payment",
+      "docs_url": "https://docs.brightdata.com/general/account/billing-and-pricing/payment.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Accepted Payment Methods",
+      "docs_url": "https://docs.brightdata.com/general/account/billing-and-pricing/payment-methods.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Payment Method Verification",
+      "docs_url": "https://docs.brightdata.com/general/account/billing-and-pricing/payment-verification.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Premium IPs (deprecated)",
+      "docs_url": "https://docs.brightdata.com/general/account/billing-and-pricing/premium-ips.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Bright Data Promo Codes",
+      "docs_url": "https://docs.brightdata.com/general/account/billing-and-pricing/promo-codes.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Account Management FAQs",
+      "docs_url": "https://docs.brightdata.com/general/account/faqs.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Limited Trial Account Restrictions",
+      "docs_url": "https://docs.brightdata.com/general/account/limited-trial-restrictions.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Account Management Overview",
+      "docs_url": "https://docs.brightdata.com/general/account/overview.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Referral Program",
+      "docs_url": "https://docs.brightdata.com/general/account/referral-program.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "SSL Certificate",
+      "docs_url": "https://docs.brightdata.com/general/account/ssl-certificate.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Users Management",
+      "docs_url": "https://docs.brightdata.com/general/account/users-management.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Azure Entra ID SSO Setup",
+      "docs_url": "https://docs.brightdata.com/general/authentication/How_to_set_up_Azure_SSO_Entra_ID_with_Bright_Data.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Google Workspace SSO Setup",
+      "docs_url": "https://docs.brightdata.com/general/authentication/How_to_set_up_SSO_with_Google_Workspace_in_Bright_Data.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Okta SSO Setup with Bright Data",
+      "docs_url": "https://docs.brightdata.com/general/authentication/How_to_set_up_SSO_with_Okta_in_Bright_Data.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Snowflake Delivery Configuration Guide",
+      "docs_url": "https://docs.brightdata.com/general/cloud-providers/snowflake.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Bright Data general FAQs",
+      "docs_url": "https://docs.brightdata.com/general/faqs.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "How Consumers Join the Peers Network",
+      "docs_url": "https://docs.brightdata.com/general/policy/How_do_consumers_join_the_Bright_Data_network_of_peers_.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Privacy Policy",
+      "docs_url": "https://docs.brightdata.com/general/policy/Privacy_Policy.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "What is Bright Data Platform?",
+      "docs_url": "https://docs.brightdata.com/general/policy/What_is_Bright_Data_platform.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Acceptable Use Policy",
+      "docs_url": "https://docs.brightdata.com/general/policy/acceptable-use-policy.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Bright Data Master Service Agreement",
+      "docs_url": "https://docs.brightdata.com/general/policy/license.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "App Privacy and Security",
+      "docs_url": "https://docs.brightdata.com/general/privacy/privacy-and-security-for-apps.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Protecting End User Resources",
+      "docs_url": "https://docs.brightdata.com/general/privacy/protect-end-users-resources.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "How does Bright Data handle Abuse Report?",
+      "docs_url": "https://docs.brightdata.com/general/security/abuse-report-handling.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Allowlist and Denylist IPs and Domains",
+      "docs_url": "https://docs.brightdata.com/general/security/allowlist-denylist-ips-domains.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Bright Data Network Security",
+      "docs_url": "https://docs.brightdata.com/general/security/network-security.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Security & Compliance",
+      "docs_url": "https://docs.brightdata.com/general/security/security-overview.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Event Log",
+      "docs_url": "https://docs.brightdata.com/general/usage-monitoring/Event_log.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Monitor your Usage",
+      "docs_url": "https://docs.brightdata.com/general/usage-monitoring/Monitoring_Residential_Network_Usage.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Usage",
+      "docs_url": "https://docs.brightdata.com/general/usage-monitoring/Usage.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Bandwidth",
+      "docs_url": "https://docs.brightdata.com/general/usage-monitoring/bandwidth.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Unlimited DC & ISP Zones: Fair Use",
+      "docs_url": "https://docs.brightdata.com/general/usage-monitoring/fair_use_allowance.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "SERP Fair Usage: Rate Limit",
+      "docs_url": "https://docs.brightdata.com/general/usage-monitoring/serp-rate-limit.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Webhook Notifications",
+      "docs_url": "https://docs.brightdata.com/general/webhook_notifications.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Webmaster Console",
+      "docs_url": "https://docs.brightdata.com/general/webmaster-console.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "How do I scrape site XYZ?",
+      "docs_url": "https://docs.brightdata.com/general/websites.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "How to Set Up Bright Data With AdsPower",
+      "docs_url": "https://docs.brightdata.com/integrations/adspower.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "How to Set Up Bright Data With Aezakmi",
+      "docs_url": "https://docs.brightdata.com/integrations/aezakmi.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "How to Set Up Bright Data With Agno",
+      "docs_url": "https://docs.brightdata.com/integrations/agno.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Overview",
+      "docs_url": "https://docs.brightdata.com/integrations/ai-integrations.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "How to Set Up Bright Data on Android",
+      "docs_url": "https://docs.brightdata.com/integrations/android.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "How to Set Up Bright Data With Antik",
+      "docs_url": "https://docs.brightdata.com/integrations/antik.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "How to Use Bright Data with Apify",
+      "docs_url": "https://docs.brightdata.com/integrations/apify.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Automation Integrations",
+      "docs_url": "https://docs.brightdata.com/integrations/automation-integrations.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "How to Use Bright Data with BeautifulSoup",
+      "docs_url": "https://docs.brightdata.com/integrations/beautifulsoup.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "How to Use Bright Data with BitBrowser",
+      "docs_url": "https://docs.brightdata.com/integrations/bitbrowser.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "How to Set Up Bright Data With Boomi",
+      "docs_url": "https://docs.brightdata.com/integrations/boomi.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Anti-detect Browser Integrations",
+      "docs_url": "https://docs.brightdata.com/integrations/browser-integrations.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "How to Set Up Bright Data With Capsolver",
+      "docs_url": "https://docs.brightdata.com/integrations/capsolver.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Set Up Bright Data With ChangeDetection",
+      "docs_url": "https://docs.brightdata.com/integrations/changedetection.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "How to Configure Proxy Settings in Chrome",
+      "docs_url": "https://docs.brightdata.com/integrations/chrome.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Set Up Bright Data With ClonBrowser",
+      "docs_url": "https://docs.brightdata.com/integrations/clonbrowser.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "How to Integrate Bright Data With CrewAI",
+      "docs_url": "https://docs.brightdata.com/integrations/crew-ai.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "How to Set Up Bright Data With DICloak",
+      "docs_url": "https://docs.brightdata.com/integrations/dicloak.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "How to Set Up Bright Data With Dify",
+      "docs_url": "https://docs.brightdata.com/integrations/dify.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Set Up Bright Data With Dolphin Anty",
+      "docs_url": "https://docs.brightdata.com/integrations/dolphin-anty.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "How to Set Up Bright Data With Easync",
+      "docs_url": "https://docs.brightdata.com/integrations/easync.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Firefox Proxy Configuration",
+      "docs_url": "https://docs.brightdata.com/integrations/firefox.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "How to Set Up Bright Data With FoxyProxy",
+      "docs_url": "https://docs.brightdata.com/integrations/foxyproxy.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "How to Use Bright Data With Geelark",
+      "docs_url": "https://docs.brightdata.com/integrations/geelark.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "How to Use Bright Data With GenLogin",
+      "docs_url": "https://docs.brightdata.com/integrations/genlogin.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Set Up Bright Data With Ghost Browser",
+      "docs_url": "https://docs.brightdata.com/integrations/ghost-browser.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "How to Set Up Bright Data With GoLogin",
+      "docs_url": "https://docs.brightdata.com/integrations/gologin.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "How to Set Up Bright Data With Haystack",
+      "docs_url": "https://docs.brightdata.com/integrations/haystack.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Set Up Bright Data With Helium Scraper",
+      "docs_url": "https://docs.brightdata.com/integrations/helium-scraper.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Set Up Bright Data With HideMyAcc",
+      "docs_url": "https://docs.brightdata.com/integrations/hidemyacc.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Set Up Bright Data With Smolagents",
+      "docs_url": "https://docs.brightdata.com/integrations/hugging-face.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "IBM Watsonx Orchestrate",
+      "docs_url": "https://docs.brightdata.com/integrations/ibm-watsonx-orchestrate.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "How to Set Up Bright Data With Incogniton",
+      "docs_url": "https://docs.brightdata.com/integrations/incogniton.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "How to Set Up Bright Data With Insomniac",
+      "docs_url": "https://docs.brightdata.com/integrations/insomniac.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Integrations",
+      "docs_url": "https://docs.brightdata.com/integrations/introduction.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "How to Use Bright Data on iOS",
+      "docs_url": "https://docs.brightdata.com/integrations/ios.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Set Up Bright Data With IXBrowser",
+      "docs_url": "https://docs.brightdata.com/integrations/ixbrowser.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "How to Set Up Bright Data With Kameleo",
+      "docs_url": "https://docs.brightdata.com/integrations/kameleo.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "How to Set Up Bright Data With Lalicat",
+      "docs_url": "https://docs.brightdata.com/integrations/lalicat.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "How to Set Up Bright Data With LangChain",
+      "docs_url": "https://docs.brightdata.com/integrations/langchain.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "How to Set Up Bright Data With Lindy.ai",
+      "docs_url": "https://docs.brightdata.com/integrations/lindy-ai.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "How to Set Up Bright Data With LlamaIndex",
+      "docs_url": "https://docs.brightdata.com/integrations/llama-index.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "How to Use Bright Data on macOS",
+      "docs_url": "https://docs.brightdata.com/integrations/macos.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "How to Set Up Bright Data With Make.com",
+      "docs_url": "https://docs.brightdata.com/integrations/make.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Set Up Bright Data With MarketerBrowser",
+      "docs_url": "https://docs.brightdata.com/integrations/marketerbrowser.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "How to Integrate Bright Data With Maskfog",
+      "docs_url": "https://docs.brightdata.com/integrations/maskfog.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "How to Set Up Bright Data With Mastra",
+      "docs_url": "https://docs.brightdata.com/integrations/mastra.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "How to Set Up Bright Data With MoreLogin",
+      "docs_url": "https://docs.brightdata.com/integrations/morelogin.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "How to Use Bright Data with MuLogin",
+      "docs_url": "https://docs.brightdata.com/integrations/mulogin.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "How to Set Up Bright Data With Multilogin",
+      "docs_url": "https://docs.brightdata.com/integrations/multilogin.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "How to Set Up Bright Data With n8n",
+      "docs_url": "https://docs.brightdata.com/integrations/n8n.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "How to Set Up Bright Data With NGINX",
+      "docs_url": "https://docs.brightdata.com/integrations/nginx.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Set Up Bright Data With Octo Browser",
+      "docs_url": "https://docs.brightdata.com/integrations/octobrowser.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "How to Set Up Bright Data With Octoparse",
+      "docs_url": "https://docs.brightdata.com/integrations/octoparse.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "How to Set Up Bright Data With OpenBullet",
+      "docs_url": "https://docs.brightdata.com/integrations/openbullet.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Set Up Bright Data With OpenClaw",
+      "docs_url": "https://docs.brightdata.com/integrations/openclaw.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Deploy Bright Data + OpenClaw on Railway",
+      "docs_url": "https://docs.brightdata.com/integrations/openclaw-railway.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "How to Set Up Bright Data With ParseHub",
+      "docs_url": "https://docs.brightdata.com/integrations/parsehub.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Set Up Bright Data With PhantomBuster",
+      "docs_url": "https://docs.brightdata.com/integrations/phantombuster.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "How to Set Up Bright Data With Pica",
+      "docs_url": "https://docs.brightdata.com/integrations/pica.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "How to Set Up Bright Data With Playwright",
+      "docs_url": "https://docs.brightdata.com/integrations/playwright.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "How to Set Up Bright Data With Postern",
+      "docs_url": "https://docs.brightdata.com/integrations/postern.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "How to Use Bright Data With Postman",
+      "docs_url": "https://docs.brightdata.com/integrations/postman.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Set Up Bright Data With Proxifier",
+      "docs_url": "https://docs.brightdata.com/integrations/proxifier.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Proxy Manager Integrations",
+      "docs_url": "https://docs.brightdata.com/integrations/proxy-manager-integrations.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "How to Set Up Bright Data With Puppeteer",
+      "docs_url": "https://docs.brightdata.com/integrations/puppeteer.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "How to Set Up Bright Data With SaleFreaks",
+      "docs_url": "https://docs.brightdata.com/integrations/salefreaks.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Scraping Tools Integrations",
+      "docs_url": "https://docs.brightdata.com/integrations/scraping-tools-integrations.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "How to Use Bright Data with Scrapy",
+      "docs_url": "https://docs.brightdata.com/integrations/scrapy.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Set Up Bright Data With Screaming Frog",
+      "docs_url": "https://docs.brightdata.com/integrations/screaming-frog.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "How to Use Selenium with Bright Data",
+      "docs_url": "https://docs.brightdata.com/integrations/selenium.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "How to Set Up Bright Data With SessionBox",
+      "docs_url": "https://docs.brightdata.com/integrations/sessionbox.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Set Up Bright Data With Shadowrocket",
+      "docs_url": "https://docs.brightdata.com/integrations/shadowrocket.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "How to Set Up Bright Data With SMLogin",
+      "docs_url": "https://docs.brightdata.com/integrations/smlogin.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Set Up Bright Data With Sphere Browser",
+      "docs_url": "https://docs.brightdata.com/integrations/sphere-browser.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Set Up Bright Data With StablerSOLO",
+      "docs_url": "https://docs.brightdata.com/integrations/stablersolo.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Set Up Bright Data With Strands Agents",
+      "docs_url": "https://docs.brightdata.com/integrations/strands.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Set Up Bright Data With SwitchyOmega",
+      "docs_url": "https://docs.brightdata.com/integrations/switchyomega.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Systems Integrations",
+      "docs_url": "https://docs.brightdata.com/integrations/systems-integrations.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Testing Integrations",
+      "docs_url": "https://docs.brightdata.com/integrations/testing-integrations.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "How to Set Up Bright Data With TexAu",
+      "docs_url": "https://docs.brightdata.com/integrations/texau.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "How to Set Up Bright Data on Ubuntu",
+      "docs_url": "https://docs.brightdata.com/integrations/ubuntu.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Set Up Bright Data With Undetectable",
+      "docs_url": "https://docs.brightdata.com/integrations/undetectable.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Set Up Bright Data With Vercel AI SDK",
+      "docs_url": "https://docs.brightdata.com/integrations/vercel-ai-sdk.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "How to Set Up Bright Data With VMLogin",
+      "docs_url": "https://docs.brightdata.com/integrations/vmlogin.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "How to Set Up Bright Data With WebHarvy",
+      "docs_url": "https://docs.brightdata.com/integrations/webharvy.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Webscraper.io Proxy Integration",
+      "docs_url": "https://docs.brightdata.com/integrations/webscraper.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "How to Set Up Bright Data on Windows",
+      "docs_url": "https://docs.brightdata.com/integrations/windows.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "How to Use Bright Data with XLogin",
+      "docs_url": "https://docs.brightdata.com/integrations/xlogin.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "How to Set Up Bright Data With xpander.ai",
+      "docs_url": "https://docs.brightdata.com/integrations/xpander-ai.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "How to Set Up Bright Data With Zapier",
+      "docs_url": "https://docs.brightdata.com/integrations/zapier.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Welcome to Bright Data",
+      "docs_url": "https://docs.brightdata.com/introduction.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "ISP",
+      "docs_url": "https://docs.brightdata.com/isp-quickstart.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Proxy Manager",
+      "docs_url": "https://docs.brightdata.com/proxy-manager-quickstart.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Browser Extension Configuration",
+      "docs_url": "https://docs.brightdata.com/proxy-networks/browser-extension/configuration.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Browser Extension FAQs",
+      "docs_url": "https://docs.brightdata.com/proxy-networks/browser-extension/faqs.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Browser Extension Features",
+      "docs_url": "https://docs.brightdata.com/proxy-networks/browser-extension/features.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "How to install the extension",
+      "docs_url": "https://docs.brightdata.com/proxy-networks/browser-extension/install.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Introduction",
+      "docs_url": "https://docs.brightdata.com/proxy-networks/browser-extension/introduction.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Getting Started with Browser Extension",
+      "docs_url": "https://docs.brightdata.com/proxy-networks/browser-extension/quickstart.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Proxy configuration options",
+      "docs_url": "https://docs.brightdata.com/proxy-networks/config-options.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "How to Configure Your Data Center Proxy",
+      "docs_url": "https://docs.brightdata.com/proxy-networks/data-center/configure-your-proxy.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Dataceter Proxy FAQ",
+      "docs_url": "https://docs.brightdata.com/proxy-networks/data-center/faqs.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Introduction to Datacenter Proxies",
+      "docs_url": "https://docs.brightdata.com/proxy-networks/data-center/introduction.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Create Your First Data Center Proxy",
+      "docs_url": "https://docs.brightdata.com/proxy-networks/data-center/quickstart.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Send your first Datacenter proxy request",
+      "docs_url": "https://docs.brightdata.com/proxy-networks/data-center/send-your-first-request.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Why Your DNS Shows a Different Country",
+      "docs_url": "https://docs.brightdata.com/proxy-networks/dns-location-mismatch.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Proxy errors troubleshooting",
+      "docs_url": "https://docs.brightdata.com/proxy-networks/errorCatalog.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Proxy products FAQ",
+      "docs_url": "https://docs.brightdata.com/proxy-networks/faqs.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Proxy Infrastructure",
+      "docs_url": "https://docs.brightdata.com/proxy-networks/introduction.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "How to Configure Your ISP Proxy",
+      "docs_url": "https://docs.brightdata.com/proxy-networks/isp/configure-your-proxy.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "ISP Proxies FAQs",
+      "docs_url": "https://docs.brightdata.com/proxy-networks/isp/faqs.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Introduction to ISP Proxies",
+      "docs_url": "https://docs.brightdata.com/proxy-networks/isp/introduction.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Create Your First ISP Proxy",
+      "docs_url": "https://docs.brightdata.com/proxy-networks/isp/quickstart.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Send your first ISP proxy request",
+      "docs_url": "https://docs.brightdata.com/proxy-networks/isp/send-your-first-request.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "proxy",
+      "name": "How to Configure the Proxy Manager",
+      "docs_url": "https://docs.brightdata.com/proxy-networks/proxy-manager/configuration.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "proxy",
+      "name": "Proxy Manager FAQs",
+      "docs_url": "https://docs.brightdata.com/proxy-networks/proxy-manager/faqs.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "proxy",
+      "name": "Proxy Manager Integration",
+      "docs_url": "https://docs.brightdata.com/proxy-networks/proxy-manager/integration.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "proxy",
+      "name": "Introduction to Proxy Manager",
+      "docs_url": "https://docs.brightdata.com/proxy-networks/proxy-manager/introduction.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "proxy",
+      "name": "Create Your First Proxy Manager",
+      "docs_url": "https://docs.brightdata.com/proxy-networks/proxy-manager/quickstart.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "proxy",
+      "name": "Secure Your Proxy Manager Setup",
+      "docs_url": "https://docs.brightdata.com/proxy-networks/proxy-manager/security.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "How to Configure Your Residential Proxy",
+      "docs_url": "https://docs.brightdata.com/proxy-networks/residential/configure-your-proxy.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Residential products FAQ",
+      "docs_url": "https://docs.brightdata.com/proxy-networks/residential/faqs.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Introduction to Residential Proxies",
+      "docs_url": "https://docs.brightdata.com/proxy-networks/residential/introduction.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Residential Network Access Policy",
+      "docs_url": "https://docs.brightdata.com/proxy-networks/residential/network-access.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Create Your First Residential Proxy",
+      "docs_url": "https://docs.brightdata.com/proxy-networks/residential/quickstart.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Send your first Residential proxy request",
+      "docs_url": "https://docs.brightdata.com/proxy-networks/residential/send-your-first-request.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "SOCKS and SOCKS5 Proxies",
+      "docs_url": "https://docs.brightdata.com/proxy-networks/socks5.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Overcoming website blocking",
+      "docs_url": "https://docs.brightdata.com/proxy-networks/website-blocking.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Release Notes",
+      "docs_url": "https://docs.brightdata.com/release-notes.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Residential",
+      "docs_url": "https://docs.brightdata.com/residential-quickstart.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Scraper Studio quickstart",
+      "docs_url": "https://docs.brightdata.com/scraper-studio-quickstart.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Scrapers quickstart",
+      "docs_url": "https://docs.brightdata.com/scrapers-quickstart.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Bright Data's Asset Shield",
+      "docs_url": "https://docs.brightdata.com/scraping-automation/bright-shield/asset-shield.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Get to know Bright Shield",
+      "docs_url": "https://docs.brightdata.com/scraping-automation/bright-shield/introduction.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Bright Data's Scraping Shield",
+      "docs_url": "https://docs.brightdata.com/scraping-automation/bright-shield/scraping-shield.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Ethical web scraping best practices",
+      "docs_url": "https://docs.brightdata.com/scraping-automation/concepts/ethical-web-scraping.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "How Bright Data handles anti-bot blocking",
+      "docs_url": "https://docs.brightdata.com/scraping-automation/concepts/how-bright-data-handles-blocking.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Modern scraping operations",
+      "docs_url": "https://docs.brightdata.com/scraping-automation/concepts/modern-scraping-operations.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "How to reduce web scraping costs",
+      "docs_url": "https://docs.brightdata.com/scraping-automation/concepts/reducing-scraping-costs.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Understanding asynchronous requests",
+      "docs_url": "https://docs.brightdata.com/scraping-automation/concepts/understanding-async-requests.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Crawl API Overview",
+      "docs_url": "https://docs.brightdata.com/scraping-automation/crawl-api/overview.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Getting Started",
+      "docs_url": "https://docs.brightdata.com/scraping-automation/crawl-api/quick-start.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Easy Scraper FAQs",
+      "docs_url": "https://docs.brightdata.com/scraping-automation/easy-scraper/faqs.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Five-Minute How-To: Easy Scraper",
+      "docs_url": "https://docs.brightdata.com/scraping-automation/easy-scraper/five-minute-how-to.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Product Overview",
+      "docs_url": "https://docs.brightdata.com/scraping-automation/easy-scraper/overview.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Getting Started with Easy Scraper",
+      "docs_url": "https://docs.brightdata.com/scraping-automation/easy-scraper/quickstart.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "FAQ: Scraping automation products",
+      "docs_url": "https://docs.brightdata.com/scraping-automation/faqs.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Web Access APIs",
+      "docs_url": "https://docs.brightdata.com/scraping-automation/introduction.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Custom CDP Functions",
+      "docs_url": "https://docs.brightdata.com/scraping-automation/scraping-browser/cdp-functions/custom.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Standard CDP Functions",
+      "docs_url": "https://docs.brightdata.com/scraping-automation/scraping-browser/cdp-functions/standard.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Browser API Code Examples",
+      "docs_url": "https://docs.brightdata.com/scraping-automation/scraping-browser/code-examples.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "How to Configure the Browser API",
+      "docs_url": "https://docs.brightdata.com/scraping-automation/scraping-browser/configuration.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Browser API FAQs",
+      "docs_url": "https://docs.brightdata.com/scraping-automation/scraping-browser/faqs.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Disable Captcha Solver",
+      "docs_url": "https://docs.brightdata.com/scraping-automation/scraping-browser/features/captcha-solver.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Browser API Playground",
+      "docs_url": "https://docs.brightdata.com/scraping-automation/scraping-browser/features/playground.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Browser API: Premium Domains",
+      "docs_url": "https://docs.brightdata.com/scraping-automation/scraping-browser/features/premium-domains.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Geolocation targeting",
+      "docs_url": "https://docs.brightdata.com/scraping-automation/scraping-browser/features/proxy-location.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Browser API Troubleshooting",
+      "docs_url": "https://docs.brightdata.com/scraping-automation/scraping-browser/features/troubleshooting.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Run Your First Browser Session",
+      "docs_url": "https://docs.brightdata.com/scraping-automation/scraping-browser/five-minute-how-to.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Introduction to Bright Data\u2019s Browser API",
+      "docs_url": "https://docs.brightdata.com/scraping-automation/scraping-browser/introduction.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Create Your First Browser API",
+      "docs_url": "https://docs.brightdata.com/scraping-automation/scraping-browser/quickstart.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "SERP API async requests",
+      "docs_url": "https://docs.brightdata.com/scraping-automation/serp-api/asynchronous-requests.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "SERP API Configuration",
+      "docs_url": "https://docs.brightdata.com/scraping-automation/serp-api/configuration.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "SERP Troubleshooting",
+      "docs_url": "https://docs.brightdata.com/scraping-automation/serp-api/debugging.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "SERP API FAQs",
+      "docs_url": "https://docs.brightdata.com/scraping-automation/serp-api/faqs.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Fast SERP images search",
+      "docs_url": "https://docs.brightdata.com/scraping-automation/serp-api/fast-serp/images-search.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Fast SERP maps search",
+      "docs_url": "https://docs.brightdata.com/scraping-automation/serp-api/fast-serp/maps-search.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Fast SERP news search",
+      "docs_url": "https://docs.brightdata.com/scraping-automation/serp-api/fast-serp/news-search.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Fast SERP quickstart",
+      "docs_url": "https://docs.brightdata.com/scraping-automation/serp-api/fast-serp/quickstart.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Fast SERP shopping search",
+      "docs_url": "https://docs.brightdata.com/scraping-automation/serp-api/fast-serp/shopping-search.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Fast SERP web search",
+      "docs_url": "https://docs.brightdata.com/scraping-automation/serp-api/fast-serp/web-search.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Google SERP Features",
+      "docs_url": "https://docs.brightdata.com/scraping-automation/serp-api/features.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Get started with Bing SERP API",
+      "docs_url": "https://docs.brightdata.com/scraping-automation/serp-api/get-started-bing-serp-api.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Get started with Google SERP API",
+      "docs_url": "https://docs.brightdata.com/scraping-automation/serp-api/get-started-google-serp-api.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Get Top 100 Google Results",
+      "docs_url": "https://docs.brightdata.com/scraping-automation/serp-api/get-top-100-google-results.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Guidelines for getting more Google ads",
+      "docs_url": "https://docs.brightdata.com/scraping-automation/serp-api/guidelines-for-getting-more-google-ads.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Introduction to SERP API",
+      "docs_url": "https://docs.brightdata.com/scraping-automation/serp-api/introduction.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Bing to Bright Data SERP Migration Guide",
+      "docs_url": "https://docs.brightdata.com/scraping-automation/serp-api/parsed-json-results/bing-to-bright-data-serp-migration-guide.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Parsed JSON Results with SERP API",
+      "docs_url": "https://docs.brightdata.com/scraping-automation/serp-api/parsed-json-results/parsing-search-results.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "SERP Pricing & Billing",
+      "docs_url": "https://docs.brightdata.com/scraping-automation/serp-api/pricing-and-billing.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "SERP API Bing Query Parameters",
+      "docs_url": "https://docs.brightdata.com/scraping-automation/serp-api/query-parameters/bing.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "SERP API DuckDuckGo Query Parameters",
+      "docs_url": "https://docs.brightdata.com/scraping-automation/serp-api/query-parameters/duckduckgo.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "SERP API Google Query Parameters",
+      "docs_url": "https://docs.brightdata.com/scraping-automation/serp-api/query-parameters/google.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "SERP API Yandex Query Parameters",
+      "docs_url": "https://docs.brightdata.com/scraping-automation/serp-api/query-parameters/yandex.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Create Your First SERP API",
+      "docs_url": "https://docs.brightdata.com/scraping-automation/serp-api/quickstart.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Send Your First SERP API Request",
+      "docs_url": "https://docs.brightdata.com/scraping-automation/serp-api/send-your-first-request.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Your First Async SERP API Request",
+      "docs_url": "https://docs.brightdata.com/scraping-automation/serp-api/your-first-async-request.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Best practices for Unlocker API",
+      "docs_url": "https://docs.brightdata.com/scraping-automation/web-unlocker/bestpractices.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Unlocker API Configuration",
+      "docs_url": "https://docs.brightdata.com/scraping-automation/web-unlocker/configuration.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Web Unlocker API Features",
+      "docs_url": "https://docs.brightdata.com/scraping-automation/web-unlocker/features.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Unlock Your First Website",
+      "docs_url": "https://docs.brightdata.com/scraping-automation/web-unlocker/five-minute-how-to.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Web Unlocker API Overview",
+      "docs_url": "https://docs.brightdata.com/scraping-automation/web-unlocker/introduction.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Create Your First Unlocker API",
+      "docs_url": "https://docs.brightdata.com/scraping-automation/web-unlocker/quickstart.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Send Your First Unlocker API Request",
+      "docs_url": "https://docs.brightdata.com/scraping-automation/web-unlocker/send-your-first-request.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "How to Setup Webhooks for Unlocker API",
+      "docs_url": "https://docs.brightdata.com/scraping-automation/web-unlocker/setup-webhooks.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Your First Async Unlocker API Request",
+      "docs_url": "https://docs.brightdata.com/scraping-automation/web-unlocker/your-first-async-request.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "JavaScript SDK quickstart",
+      "docs_url": "https://docs.brightdata.com/sdk-js-quickstart.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Python SDK quickstart",
+      "docs_url": "https://docs.brightdata.com/sdk-quickstart.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Search API",
+      "docs_url": "https://docs.brightdata.com/search-api-quickstart.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "docs",
+      "name": "Unlocker API quickstart",
+      "docs_url": "https://docs.brightdata.com/unlocker-api-quickstart.md",
+      "kind": "doc-page"
+    },
+    {
+      "category": "api-reference",
+      "name": "proxy-rest-api",
+      "docs_url": "https://docs.brightdata.com/api-reference/proxy-rest-api.json",
+      "kind": "doc-page"
+    },
+    {
+      "category": "api-reference",
+      "name": "openapi",
+      "docs_url": "https://docs.brightdata.com/api-reference/openapi.json",
+      "kind": "doc-page"
+    },
+    {
+      "category": "api-reference",
+      "name": "openapi-reseller",
+      "docs_url": "https://docs.brightdata.com/api-reference/openapi-reseller.json",
+      "kind": "doc-page"
+    },
+    {
+      "category": "api-reference",
+      "name": "datasets-rest-api",
+      "docs_url": "https://docs.brightdata.com/cn/api-reference/datasets-rest-api.json",
+      "kind": "doc-page"
+    },
+    {
+      "category": "api-reference",
+      "name": "web-scraper-ide-rest-api",
+      "docs_url": "https://docs.brightdata.com/api-reference/web-scraper-ide-rest-api.json",
+      "kind": "doc-page"
+    },
+    {
+      "category": "api-reference",
+      "name": "web-archive-api",
+      "docs_url": "https://docs.brightdata.com/api-reference/web-archive-api.json",
+      "kind": "doc-page"
+    },
+    {
+      "category": "api-reference",
+      "name": "unlocker-rest-api",
+      "docs_url": "https://docs.brightdata.com/api-reference/unlocker-rest-api.json",
+      "kind": "doc-page"
+    },
+    {
+      "category": "api-reference",
+      "name": "serp-rest-api",
+      "docs_url": "https://docs.brightdata.com/api-reference/serp-rest-api.json",
+      "kind": "doc-page"
+    },
+    {
+      "category": "api-reference",
+      "name": "youtube-videos-collect-by-url",
+      "docs_url": "https://docs.brightdata.com/api-reference/sdk-specs/youtube-videos-collect-by-url.json",
+      "kind": "doc-page"
+    },
+    {
+      "category": "api-reference",
+      "name": "tiktok-profiles-collect-by-url",
+      "docs_url": "https://docs.brightdata.com/api-reference/sdk-specs/tiktok-profiles-collect-by-url.json",
+      "kind": "doc-page"
+    },
+    {
+      "category": "api-reference",
+      "name": "tiktok-posts-collect-by-url",
+      "docs_url": "https://docs.brightdata.com/api-reference/sdk-specs/tiktok-posts-collect-by-url.json",
+      "kind": "doc-page"
+    },
+    {
+      "category": "api-reference",
+      "name": "tiktok-comments-collect-by-url",
+      "docs_url": "https://docs.brightdata.com/api-reference/sdk-specs/tiktok-comments-collect-by-url.json",
+      "kind": "doc-page"
+    },
+    {
+      "category": "api-reference",
+      "name": "reddit-posts-collect-by-url",
+      "docs_url": "https://docs.brightdata.com/api-reference/sdk-specs/reddit-posts-collect-by-url.json",
+      "kind": "doc-page"
+    },
+    {
+      "category": "api-reference",
+      "name": "linkedin-profiles-collect-by-url",
+      "docs_url": "https://docs.brightdata.com/api-reference/sdk-specs/linkedin-profiles-collect-by-url.json",
+      "kind": "doc-page"
+    },
+    {
+      "category": "api-reference",
+      "name": "linkedin-posts-collect-by-url",
+      "docs_url": "https://docs.brightdata.com/api-reference/sdk-specs/linkedin-posts-collect-by-url.json",
+      "kind": "doc-page"
+    },
+    {
+      "category": "api-reference",
+      "name": "linkedin-jobs-collect-by-url",
+      "docs_url": "https://docs.brightdata.com/api-reference/sdk-specs/linkedin-jobs-collect-by-url.json",
+      "kind": "doc-page"
+    },
+    {
+      "category": "api-reference",
+      "name": "linkedin-companies-collect-by-url",
+      "docs_url": "https://docs.brightdata.com/api-reference/sdk-specs/linkedin-companies-collect-by-url.json",
+      "kind": "doc-page"
+    },
+    {
+      "category": "api-reference",
+      "name": "instagram-reels-collect-by-url",
+      "docs_url": "https://docs.brightdata.com/api-reference/sdk-specs/instagram-reels-collect-by-url.json",
+      "kind": "doc-page"
+    },
+    {
+      "category": "api-reference",
+      "name": "instagram-profiles-collect-by-url",
+      "docs_url": "https://docs.brightdata.com/api-reference/sdk-specs/instagram-profiles-collect-by-url.json",
+      "kind": "doc-page"
+    },
+    {
+      "category": "api-reference",
+      "name": "instagram-posts-collect-by-url",
+      "docs_url": "https://docs.brightdata.com/api-reference/sdk-specs/instagram-posts-collect-by-url.json",
+      "kind": "doc-page"
+    },
+    {
+      "category": "api-reference",
+      "name": "instagram-comments-collect-by-url",
+      "docs_url": "https://docs.brightdata.com/api-reference/sdk-specs/instagram-comments-collect-by-url.json",
+      "kind": "doc-page"
+    },
+    {
+      "category": "api-reference",
+      "name": "facebook-reels-collect-by-url",
+      "docs_url": "https://docs.brightdata.com/api-reference/sdk-specs/facebook-reels-collect-by-url.json",
+      "kind": "doc-page"
+    },
+    {
+      "category": "api-reference",
+      "name": "facebook-posts-collect-by-url",
+      "docs_url": "https://docs.brightdata.com/api-reference/sdk-specs/facebook-posts-collect-by-url.json",
+      "kind": "doc-page"
+    },
+    {
+      "category": "api-reference",
+      "name": "facebook-posts-by-group-collect-by-url",
+      "docs_url": "https://docs.brightdata.com/api-reference/sdk-specs/facebook-posts-by-group-collect-by-url.json",
+      "kind": "doc-page"
+    },
+    {
+      "category": "api-reference",
+      "name": "facebook-pages-posts-collect-by-url",
+      "docs_url": "https://docs.brightdata.com/api-reference/sdk-specs/facebook-pages-posts-collect-by-url.json",
+      "kind": "doc-page"
+    },
+    {
+      "category": "api-reference",
+      "name": "facebook-comments-collect-by-url",
+      "docs_url": "https://docs.brightdata.com/api-reference/sdk-specs/facebook-comments-collect-by-url.json",
+      "kind": "doc-page"
+    },
+    {
+      "category": "api-reference",
+      "name": "chatgpt-search-by-prompt",
+      "docs_url": "https://docs.brightdata.com/api-reference/sdk-specs/chatgpt-search-by-prompt.json",
+      "kind": "doc-page"
+    },
+    {
+      "category": "api-reference",
+      "name": "amazon-sellers-info-collect-by-url",
+      "docs_url": "https://docs.brightdata.com/api-reference/sdk-specs/amazon-sellers-info-collect-by-url.json",
+      "kind": "doc-page"
+    },
+    {
+      "category": "api-reference",
+      "name": "amazon-reviews-collect-by-url",
+      "docs_url": "https://docs.brightdata.com/api-reference/sdk-specs/amazon-reviews-collect-by-url.json",
+      "kind": "doc-page"
+    },
+    {
+      "category": "api-reference",
+      "name": "amazon-products-collect-by-url",
+      "docs_url": "https://docs.brightdata.com/api-reference/sdk-specs/amazon-products-collect-by-url.json",
+      "kind": "doc-page"
+    },
+    {
+      "category": "api-reference",
+      "name": "scraping-shield-rest-api",
+      "docs_url": "https://docs.brightdata.com/api-reference/scraping-shield-rest-api.json",
+      "kind": "doc-page"
+    },
+    {
+      "category": "api-reference",
+      "name": "cn-web-scraper-ide-rest-api",
+      "docs_url": "https://docs.brightdata.com/api-reference/cn-web-scraper-ide-rest-api.json",
+      "kind": "doc-page"
+    },
+    {
+      "category": "api-reference",
+      "name": "scraper-rest-api",
+      "docs_url": "https://docs.brightdata.com/api-reference/rest-api/scraper/scraper-rest-api.json",
+      "kind": "doc-page"
+    },
+    {
+      "category": "api-reference",
+      "name": "crawl-rest-api",
+      "docs_url": "https://docs.brightdata.com/api-reference/rest-api/scraper/crawl-rest-api.json",
+      "kind": "doc-page"
+    },
+    {
+      "category": "api-reference",
+      "name": "cn-scraper-rest-api",
+      "docs_url": "https://docs.brightdata.com/api-reference/rest-api/scraper/cn-scraper-rest-api.json",
+      "kind": "doc-page"
+    },
+    {
+      "category": "api-reference",
+      "name": "cn-crawl-rest-api",
+      "docs_url": "https://docs.brightdata.com/api-reference/rest-api/scraper/cn-crawl-rest-api.json",
+      "kind": "doc-page"
+    },
+    {
+      "category": "api-reference",
+      "name": "proxy-manager",
+      "docs_url": "https://docs.brightdata.com/api-reference/proxy-manager.json",
+      "kind": "doc-page"
+    },
+    {
+      "category": "api-reference",
+      "name": "media-data-api",
+      "docs_url": "https://docs.brightdata.com/api-reference/media-data-api/media-data-api.json",
+      "kind": "doc-page"
+    },
+    {
+      "category": "api-reference",
+      "name": "filter-csv-json",
+      "docs_url": "https://docs.brightdata.com/api-reference/filter-csv-json.json",
+      "kind": "doc-page"
+    },
+    {
+      "category": "api-reference",
+      "name": "deep-lookup",
+      "docs_url": "https://docs.brightdata.com/api-reference/deep-lookup.json",
+      "kind": "doc-page"
+    },
+    {
+      "category": "api-reference",
+      "name": "dca-custom-inputs",
+      "docs_url": "https://docs.brightdata.com/api-reference/dca-custom-inputs.json",
+      "kind": "doc-page"
+    },
+    {
+      "category": "api-reference",
+      "name": "dca-api",
+      "docs_url": "https://docs.brightdata.com/api-reference/dca-api.json",
+      "kind": "doc-page"
+    },
+    {
+      "category": "api-reference",
+      "name": "cn-unlocker-rest-api",
+      "docs_url": "https://docs.brightdata.com/api-reference/cn-unlocker-rest-api.json",
+      "kind": "doc-page"
+    },
+    {
+      "category": "api-reference",
+      "name": "cn-serp-rest-api",
+      "docs_url": "https://docs.brightdata.com/api-reference/cn-serp-rest-api.json",
+      "kind": "doc-page"
+    },
+    {
+      "category": "api-reference",
+      "name": "cn-scraping-shield-rest-api",
+      "docs_url": "https://docs.brightdata.com/api-reference/cn-scraping-shield-rest-api.json",
+      "kind": "doc-page"
+    },
+    {
+      "category": "api-reference",
+      "name": "cn-proxy-rest-api",
+      "docs_url": "https://docs.brightdata.com/api-reference/cn-proxy-rest-api.json",
+      "kind": "doc-page"
+    },
+    {
+      "category": "api-reference",
+      "name": "cn-openapi",
+      "docs_url": "https://docs.brightdata.com/api-reference/cn-openapi.json",
+      "kind": "doc-page"
+    },
+    {
+      "category": "api-reference",
+      "name": "cn-openapi-reseller",
+      "docs_url": "https://docs.brightdata.com/api-reference/cn-openapi-reseller.json",
+      "kind": "doc-page"
+    },
+    {
+      "category": "api-reference",
+      "name": "cn-filter-csv-json",
+      "docs_url": "https://docs.brightdata.com/api-reference/cn-filter-csv-json.json",
+      "kind": "doc-page"
+    },
+    {
+      "category": "api-reference",
+      "name": "cn-deep-lookup",
+      "docs_url": "https://docs.brightdata.com/api-reference/cn-deep-lookup.json",
+      "kind": "doc-page"
+    },
+    {
+      "category": "api-reference",
+      "name": "cn-dca-api",
+      "docs_url": "https://docs.brightdata.com/api-reference/cn-dca-api.json",
+      "kind": "doc-page"
+    },
+    {
+      "category": "api-reference",
+      "name": "browser-api",
+      "docs_url": "https://docs.brightdata.com/api-reference/browser-api.json",
+      "kind": "doc-page"
+    },
+    {
+      "category": "api-reference",
+      "name": "async-api-reference",
+      "docs_url": "https://docs.brightdata.com/api-reference/async-api-reference.json",
+      "kind": "doc-page"
+    }
+  ]
+}
